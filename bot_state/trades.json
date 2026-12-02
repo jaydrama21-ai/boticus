@@ -2791,7 +2791,10 @@
     "regime": "ranging",
     "status": "open",
     "opened_at": "2026-12-02T10:01:31.134363-05:00",
-    "paper_mode": true
+    "paper_mode": true,
+    "unrealized_pl": -133.0,
+    "unrealized_pct": -36.44,
+    "current_price": 2.32
   },
   {
     "order_id": "b48faca3-491a-478f-8e42-f1fd2522aae5",
@@ -2818,9 +2821,18 @@
     "ai_rec": "reduce_size",
     "vix": 19.3799991607666,
     "regime": "ranging",
-    "status": "open",
+    "status": "closed",
     "opened_at": "2026-12-02T10:02:24.360002-05:00",
-    "paper_mode": true
+    "paper_mode": true,
+    "unrealized_pl": -298.0,
+    "unrealized_pct": -62.87,
+    "current_price": 0.88,
+    "close_reason": "PREMIUM_STOP (-64% premium)",
+    "closed_at": "2026-12-02T13:58:08.318793-05:00",
+    "closed_price": 0.88,
+    "close_priced_from": "fill",
+    "pnl_pct": -62.87,
+    "pnl": -298.0
   },
   {
     "order_id": "5482d391-05a7-4ba5-826a-ac159716df15",
@@ -2849,6 +2861,38 @@
     "regime": "ranging",
     "status": "open",
     "opened_at": "2026-12-02T10:02:58.197692-05:00",
+    "paper_mode": true,
+    "unrealized_pl": -95.0,
+    "unrealized_pct": -15.2,
+    "current_price": 5.3
+  },
+  {
+    "order_id": "4e0f8df0-80dc-4278-920f-008cc314ce32",
+    "symbol": "XBI",
+    "option_symbol": "XBI261218C00163000",
+    "is_option": true,
+    "option_type": "call",
+    "strike": 163.0,
+    "expiry": "2026-12-18",
+    "contracts": 1,
+    "direction": "long",
+    "signal_type": "stock_long",
+    "entry_price": 4.7,
+    "entry_premium": 4.7,
+    "entry_quoted": 4.64,
+    "entry_filled": true,
+    "underlying_entry": 163.1,
+    "underlying_stop": 152.08,
+    "underlying_target": 184.15,
+    "shares": 1,
+    "risk_amount": 470.0,
+    "criteria": 102.2,
+    "ai_score": 62.0,
+    "ai_rec": "reduce_size",
+    "vix": 18.549999237060547,
+    "regime": "ranging",
+    "status": "open",
+    "opened_at": "2026-12-02T13:58:27.197900-05:00",
     "paper_mode": true
   }
 ]
