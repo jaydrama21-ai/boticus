@@ -127035,3 +127035,151 @@ Run complete: 1 new position(s) opened
 [08:48:16] INFO    SHA check auto_adjust_latest.json: 200
 [08:48:17] INFO    Commit auto_adjust_latest.json: 200
 [08:48:17] INFO    Committed auto_adjust_latest.json to repo
+[08:48:18] INFO    SHA check bot.log: 200
+[08:48:23] INFO    Commit bot.log: 200
+[08:48:23] INFO    Committed bot.log to repo
+[08:48:23] INFO    SHA check watchlist.json: 200
+[08:48:25] INFO    Commit watchlist.json: 200
+[08:48:25] INFO    Committed watchlist.json to repo
+[08:48:25] INFO    SHA check research_digest.json: 200
+[08:48:26] INFO    Commit research_digest.json: 200
+[08:48:26] INFO    Committed research_digest.json to repo
+[08:48:26] INFO    SHA check fed_insights.json: 200
+[08:48:27] INFO    Commit fed_insights.json: 200
+[08:48:27] INFO    Committed fed_insights.json to repo
+[08:48:28] INFO    SHA check tg_offset.json: 200
+[08:48:29] INFO    Commit tg_offset.json: 200
+[08:48:29] INFO    Committed tg_offset.json to repo
+[08:48:29] INFO    Skip paused.json — not found at bot_state/paused.json
+[08:48:29] INFO    SHA check near_miss.json: 200
+[08:48:31] INFO    Commit near_miss.json: 200
+[08:48:31] INFO    Committed near_miss.json to repo
+[08:48:31] INFO    SHA check last_run.json: 200
+[08:48:32] INFO    Commit last_run.json: 200
+[08:48:32] INFO    Committed last_run.json to repo
+[08:48:32] INFO    SHA check risk_overrides.json: 200
+[08:48:33] INFO    Commit risk_overrides.json: 200
+[08:48:33] INFO    Committed risk_overrides.json to repo
+[08:48:34] INFO    SHA check risk_overrides_pending.json: 200
+[08:48:35] INFO    Commit risk_overrides_pending.json: 200
+[08:48:35] INFO    Committed risk_overrides_pending.json to repo
+[08:48:35] INFO    Skip risk_overrides_prev.json — not found at bot_state/risk_overrides_prev.json
+[08:48:35] INFO  State commit complete: 13/15 files
+[12:26:13] INFO  ============================================================
+[12:26:13] INFO  TRADING BOT RUN | 2026-12-15 12:26 ET | open | mode=scan
+[12:26:13] INFO  Paper mode: True | Telegram: yes
+[12:26:13] INFO  ============================================================
+[12:26:13] INFO  Applied risk overrides: {'rsi_min': 45, 'rsi_max': 72, 'volume_min_mult': 1.1, 'atr_pct_max': 0.05, 'stop_loss_atr_mult': 2.2, 'take_profit_atr_mult': 4.2}
+[12:26:13] INFO  Fetching macro data...
+[12:26:14] INFO    Futures: ES=+0.20% NQ=+1.11% Gold=+0.95% -> RISK-ON
+[12:26:14] INFO    Fed:3.88% CPI:3.7% VIX:25.0(normal) Regime:ranging
+[12:26:14] WARN    HIGH-IMPACT EVENT TODAY: ['FOMC']
+[12:26:14] INFO    Scanning StockTwits sentiment...
+[12:26:22] INFO    Fear & Greed: 23 (extreme fear) +0.0 from yesterday
+[12:26:22] INFO    Market breadth: 50% above SMA50 — neutral
+[12:26:22] INFO  Fetching price data for 62 tickers...
+[12:26:22] INFO    SPY    $ 693.17 (-0.6%)  RSI: 32.7  ATR:1.84%  Vol:0.9x  dn
+[12:26:22] INFO    QQQ    $ 632.77 (+0.2%)  RSI: 41.1  ATR:2.69%  Vol:0.7x  dn
+[12:26:23] INFO    IWM    $ 258.44 (-1.0%)  RSI: 34.0  ATR:1.92%  Vol:1.0x  dn
+[12:26:23] INFO    DIA    $ 479.19 (-1.3%)  RSI: 30.6  ATR:1.64%  Vol:0.9x  dn
+[12:26:23] INFO    MDY    $ 636.07 (-0.6%)  RSI: 37.2  ATR:1.73%  Vol:0.7x  dn
+[12:26:24] INFO    VXX    $  23.05 (+0.7%)  RSI: 56.5  ATR:7.98%  Vol:0.9x  ->
+[12:26:24] INFO    EEM    $  55.05 (-2.5%)  RSI: 36.6  ATR:2.63%  Vol:1.5x  dn
+[12:26:24] INFO    EFA    $  96.22 (-1.3%)  RSI: 31.2  ATR:1.38%  Vol:1.1x  dn
+[12:26:24] INFO    FXI    $  30.36 (-2.2%)  RSI: 32.5  ATR:1.58%  Vol:1.2x  dn
+[12:26:25] INFO    EWJ    $  85.42 (-1.1%)  RSI: 35.7  ATR:1.82%  Vol:0.6x  dn
+[12:26:25] INFO    IEUR   $  69.98 (-1.3%)  RSI: 33.3  ATR:1.38%  Vol:0.3x  dn
+[12:26:25] INFO    MACRO TRIGGER on AAPL: china
+[12:26:25] INFO    MACRO ALERT on AAPL: china
+[12:26:25] INFO    AAPL   $ 329.17 (-1.1%)  RSI: 34.0  ATR:2.22%  Vol:0.8x  dn NEG
+[12:26:26] INFO    MSFT   $ 423.90 (-1.0%)  RSI: 28.2  ATR:3.69%  Vol:0.8x  dn
+[12:26:26] INFO    MACRO TRIGGER on NVDA: china
+[12:26:26] INFO    MACRO ALERT on NVDA: china
+[12:26:26] INFO    NVDA   $ 121.26 (-1.9%)  RSI: 30.2  ATR:7.72%  Vol:0.9x  dn NEG
+[12:26:27] INFO    GOOGL  $ 265.14 (-0.5%)  RSI: 35.4  ATR:3.73%  Vol:0.6x  dn
+[12:26:27] INFO    META   $ 668.42 (+1.4%)  RSI: 56.6  ATR:3.90%  Vol:0.8x  up
+[12:26:27] INFO    AMZN   $ 253.58 (+0.1%)  RSI: 47.7  ATR:3.28%  Vol:0.7x  dn
+[12:26:28] INFO    TSLA   $ 369.06 (+1.8%)  RSI: 46.4  ATR:5.13%  Vol:1.2x  dn
+[12:26:28] INFO    AMD    $ 417.60 (+2.2%)  RSI: 43.4  ATR:8.43%  Vol:0.6x  dn
+[12:26:28] INFO    PLTR   $ 180.64 (+2.7%)  RSI: 53.7  ATR:4.72%  Vol:0.5x  dn
+[12:26:29] INFO    COIN   $  89.50 (-5.5%)  RSI: 32.9  ATR:8.82%  Vol:1.1x  dn
+[12:26:29] INFO    JPM    $ 289.82 (-1.5%)  RSI: 23.5  ATR:2.63%  Vol:1.0x  dn
+[12:26:29] INFO    BAC    $  43.88 (-0.9%)  RSI: 21.5  ATR:2.51%  Vol:1.2x  dn
+[12:26:30] INFO    GS     $ 771.15 (-0.9%)  RSI: 34.3  ATR:3.28%  Vol:0.6x  dn
+[12:26:30] INFO    MS     $ 158.37 (-1.3%)  RSI: 29.7  ATR:3.16%  Vol:0.6x  dn
+[12:26:31] INFO    C      $ 104.06 (-2.1%)  RSI: 25.4  ATR:3.13%  Vol:0.9x  dn
+[12:26:31] INFO    XOM    $ 147.87 (-2.2%)  RSI: 26.1  ATR:2.50%  Vol:0.7x  dn NEG
+[12:26:31] INFO    CVX    $ 192.34 (-2.3%)  RSI: 25.5  ATR:2.40%  Vol:0.8x  dn
+[12:26:32] INFO    UNH    $ 336.48 (-1.0%)  RSI: 34.1  ATR:3.31%  Vol:0.4x  dn NEG
+[12:26:33] INFO    LLY    $1349.63 (-1.0%)  RSI: 44.1  ATR:2.72%  Vol:0.6x  up NEG
+[12:26:33] INFO    ABBV   $ 280.03 (-2.3%)  RSI: 39.5  ATR:2.26%  Vol:0.6x  dn
+[12:26:33] INFO    XLK    $ 153.60 (+0.3%)  RSI: 39.4  ATR:3.61%  Vol:0.8x  dn
+[12:26:34] INFO    XLF    $  52.90 (-1.4%)  RSI: 29.1  ATR:1.77%  Vol:1.7x  dn
+[12:26:34] INFO    XLE    $  57.20 (-1.8%)  RSI: 27.9  ATR:2.39%  Vol:1.2x  dn
+[12:26:34] INFO    XLV    $ 176.03 (-1.3%)  RSI: 37.6  ATR:1.79%  Vol:1.3x  dn
+[12:26:35] INFO    XBI    $ 155.78 (-0.1%)  RSI: 49.4  ATR:2.78%  Vol:1.0x  up
+[12:26:35] INFO    XRT    $  83.97 (-1.9%)  RSI: 38.2  ATR:2.20%  Vol:0.5x  dn
+[12:26:35] INFO    XLU    $  42.07 (-0.2%)  RSI: 37.5  ATR:1.56%  Vol:1.2x  dn
+[12:26:36] INFO    XLI    $ 160.24 (-1.2%)  RSI: 39.8  ATR:2.06%  Vol:0.9x  dn
+[12:26:36] INFO    XLP    $  88.27 (-0.9%)  RSI: 39.2  ATR:1.58%  Vol:0.6x  dn
+[12:26:36] INFO    TLT    $  82.22 (-0.1%)  RSI: 62.7  ATR:0.90%  Vol:1.1x  ->
+[12:26:36] INFO    GLD    $ 339.34 (+1.2%)  RSI: 45.2  ATR:2.21%  Vol:0.6x  dn
+[12:26:37] INFO    SLV    $  38.78 (+2.7%)  RSI: 40.6  ATR:4.38%  Vol:0.9x  dn
+[12:26:37] INFO    USO    $ 127.31 (-1.7%)  RSI: 33.6  ATR:3.45%  Vol:0.6x  dn
+[12:26:37] INFO    UUP    $  30.26 (-0.1%)  RSI: 70.9  ATR:0.45%  Vol:0.6x  up
+[12:26:38] INFO    IJR    $ 129.38 (-1.5%)  RSI: 31.0  ATR:1.85%  Vol:2.2x  dn
+[12:26:38] INFO    RARE   $  18.27 (-0.8%)  RSI: 52.9  ATR:4.61%  Vol:0.2x  ->
+[12:26:39] INFO    RKLB   $  59.29 (+4.2%)  RSI: 55.0  ATR:7.13%  Vol:1.4x  ->
+[12:26:39] INFO    SMCI   $  21.17 (-0.1%)  RSI: 35.7  ATR:9.04%  Vol:0.7x  dn
+[12:26:39] INFO    HOOD   $  64.39 (-3.8%)  RSI: 36.2  ATR:6.88%  Vol:0.9x  dn
+[12:26:40] INFO    AMC    $   3.87 (+3.3%)  RSI: 67.9  ATR:5.59%  Vol:1.0x  up
+[12:26:40] INFO    SOXL   $  31.77 (+3.5%)  RSI: 38.9  ATR:24.84%  Vol:1.1x  dn
+[12:26:40] INFO    SOXS   $  51.64 (-3.4%)  RSI: 50.0  ATR:17.68%  Vol:1.1x  ->
+[12:26:41] INFO    SOFI   $  12.10 (-2.8%)  RSI: 33.6  ATR:5.52%  Vol:1.3x  dn
+[12:26:41] INFO    MRNA   $ 222.63 (-2.0%)  RSI: 45.5  ATR:7.56%  Vol:0.7x  dn
+[12:26:41] INFO    MACRO TRIGGER on BABA: china
+[12:26:41] INFO    MACRO ALERT on BABA: china
+[12:26:41] INFO    BABA   $  83.80 (-1.8%)  RSI: 36.7  ATR:3.48%  Vol:0.9x  dn NEG
+[12:26:42] INFO    KTOS   $  33.33 (+2.3%)  RSI: 51.7  ATR:5.30%  Vol:0.7x  dn
+[12:26:42] INFO    FCX    $  48.13 (-1.3%)  RSI: 34.2  ATR:5.00%  Vol:0.7x  dn
+[12:26:42] INFO    EDIT   $   1.67 (-0.3%)  RSI: 37.2  ATR:9.83%  Vol:0.5x  dn
+[12:26:43] INFO    MP     $  33.78 (-0.6%)  RSI: 40.1  ATR:7.84%  Vol:1.1x  dn
+[12:26:43] INFO    GEVO   $   1.59 (+10.4%)  RSI: 52.2  ATR:7.09%  Vol:1.5x  ->
+[12:26:46] INFO  Account equity: $918,684.37 | Buying power: $3,674,641.48
+[12:26:46] WARN  Small-account mode: sizing as $2,000.00 (real equity $918,684.37) | pos cap 34%
+[12:26:46] WARN  Options-only mode ON | 14-21 DTE | ITM strike
+[12:26:46] INFO  Macro alert already sent today — skipping
+[12:26:46] INFO  
+-- Position Monitor ------------------------------------------
+[12:26:46] INFO  Syncing positions from Alpaca...
+[12:26:46] INFO  Position sync complete
+[12:26:47] ERROR   Option close failed CVX261218C00215000: 403 {"code":40310000,"message":"order has been rejected due to no available quote for symbol. please ree
+[12:26:47] INFO    OPTION CLOSED XBI261218C00163000 x1 @ $0.20 (fill) P&L -95.7% ($-450) — PREMIUM_STOP (-97% premium)
+[12:26:47] INFO  Trade outcome logged: XBI PREMIUM_STOP (-97% premium) -95.7%
+[12:26:48] INFO  Telegram sent (70 chars) attempt 1
+[12:26:49] INFO    OPTION CLOSED XLV261218C00185000 x2 @ $0.02 (fill) P&L -99.4% ($-636) — STOP (underlying $176.03)
+[12:26:49] INFO  Trade outcome logged: XLV STOP (underlying $176.03) -99.4%
+[12:26:49] INFO  Telegram sent (68 chars) attempt 1
+[12:26:49] INFO  Monitoring 3 open position(s)
+[12:26:49] INFO    Real-time quote XBI: $155.75
+[12:26:49] INFO    Real-time quote CVX: $192.69
+[12:26:49] INFO    Real-time quote XLV: $176.03
+[12:26:50] INFO  -- Monitor complete -------------------------------------------
+
+[12:26:50] INFO  Open positions: 1/3
+[12:26:50] INFO  Scanning 62 tickers | open | Regime:ranging | VIX:25.0
+[12:26:50] INFO  Scan complete: 0 signal(s) | 0 near-misses
+[12:26:51] INFO  Telegram sent (269 chars) attempt 1
+[12:26:51] INFO  No signals this run — exiting
+[12:26:51] INFO    SHA check trades.json: 200
+[12:26:53] INFO    Commit trades.json: 200
+[12:26:53] INFO    Committed trades.json to repo
+[12:26:53] INFO    SHA check feedback.json: 200
+[12:26:54] INFO    Commit feedback.json: 200
+[12:26:54] INFO    Committed feedback.json to repo
+[12:26:55] INFO    SHA check backtest_latest.json: 200
+[12:26:56] INFO    Commit backtest_latest.json: 200
+[12:26:56] INFO    Committed backtest_latest.json to repo
+[12:26:56] INFO    SHA check auto_adjust_latest.json: 200
+[12:26:58] INFO    Commit auto_adjust_latest.json: 200
+[12:26:58] INFO    Committed auto_adjust_latest.json to repo
