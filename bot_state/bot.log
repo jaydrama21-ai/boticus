@@ -127807,3 +127807,184 @@ Run complete: 0 new position(s) opened
 [12:31:57] INFO    SHA check auto_adjust_latest.json: 200
 [12:31:58] INFO    Commit auto_adjust_latest.json: 200
 [12:31:58] INFO    Committed auto_adjust_latest.json to repo
+[12:31:59] INFO    SHA check bot.log: 200
+[12:32:02] INFO    Commit bot.log: 200
+[12:32:02] INFO    Committed bot.log to repo
+[12:32:02] INFO    SHA check watchlist.json: 200
+[12:32:03] INFO    Commit watchlist.json: 200
+[12:32:03] INFO    Committed watchlist.json to repo
+[12:32:03] INFO    SHA check research_digest.json: 200
+[12:32:04] INFO    Commit research_digest.json: 200
+[12:32:04] INFO    Committed research_digest.json to repo
+[12:32:04] INFO    SHA check fed_insights.json: 200
+[12:32:06] INFO    Commit fed_insights.json: 200
+[12:32:06] INFO    Committed fed_insights.json to repo
+[12:32:06] INFO    SHA check tg_offset.json: 200
+[12:32:07] INFO    Commit tg_offset.json: 200
+[12:32:07] INFO    Committed tg_offset.json to repo
+[12:32:07] INFO    Skip paused.json — not found at bot_state/paused.json
+[12:32:07] INFO    SHA check near_miss.json: 200
+[12:32:09] INFO    Commit near_miss.json: 200
+[12:32:09] INFO    Committed near_miss.json to repo
+[12:32:09] INFO    SHA check last_run.json: 200
+[12:32:10] INFO    Commit last_run.json: 200
+[12:32:10] INFO    Committed last_run.json to repo
+[12:32:10] INFO    SHA check risk_overrides.json: 200
+[12:32:11] INFO    Commit risk_overrides.json: 200
+[12:32:11] INFO    Committed risk_overrides.json to repo
+[12:32:11] INFO    SHA check risk_overrides_pending.json: 200
+[12:32:12] INFO    Commit risk_overrides_pending.json: 200
+[12:32:12] INFO    Committed risk_overrides_pending.json to repo
+[12:32:12] INFO    Skip risk_overrides_prev.json — not found at bot_state/risk_overrides_prev.json
+[12:32:12] INFO  State commit complete: 13/15 files
+[13:16:03] INFO  ============================================================
+[13:16:03] INFO  TRADING BOT RUN | 2026-12-17 13:16 ET | open | mode=scan
+[13:16:03] INFO  Paper mode: True | Telegram: yes
+[13:16:03] INFO  ============================================================
+[13:16:03] INFO  Applied risk overrides: {'rsi_min': 45, 'rsi_max': 72, 'volume_min_mult': 1.1, 'atr_pct_max': 0.05, 'stop_loss_atr_mult': 2.2, 'take_profit_atr_mult': 4.2}
+[13:16:03] INFO  Fetching macro data...
+[13:16:06] INFO    Futures: ES=+3.95% NQ=+5.14% Gold=+2.53% -> MILDLY-RISK-ON
+[13:16:06] INFO    Fed:3.88% CPI:3.7% VIX:20.6(normal) Regime:ranging
+[13:16:06] INFO    Scanning StockTwits sentiment...
+[13:16:12] INFO    Fear & Greed: 32 (fear) +0.0 from yesterday
+[13:16:12] INFO    Market breadth: 50% above SMA50 — neutral
+[13:16:12] INFO  Fetching price data for 62 tickers...
+[13:16:13] INFO    SPY    $ 717.22 (+3.0%)  RSI: 47.2  ATR:1.88%  Vol:1.1x  dn
+[13:16:13] INFO    QQQ    $ 664.84 (+4.1%)  RSI: 52.6  ATR:2.68%  Vol:0.9x  dn
+[13:16:14] INFO    IWM    $ 264.41 (+2.3%)  RSI: 45.1  ATR:1.92%  Vol:1.0x  dn
+[13:16:14] INFO    DIA    $ 489.36 (+2.1%)  RSI: 41.4  ATR:1.63%  Vol:0.8x  dn
+[13:16:14] INFO    MDY    $ 646.02 (+1.5%)  RSI: 45.0  ATR:1.73%  Vol:0.5x  dn
+[13:16:14] INFO    VXX    $  20.83 (-7.3%)  RSI: 48.5  ATR:8.74%  Vol:0.8x  ->
+[13:16:15] INFO    EEM    $  57.42 (+2.8%)  RSI: 48.6  ATR:2.41%  Vol:0.9x  dn
+[13:16:15] INFO    EFA    $  97.11 (+1.5%)  RSI: 39.4  ATR:1.34%  Vol:1.0x  dn
+[13:16:15] INFO    FXI    $  30.57 (+1.1%)  RSI: 41.3  ATR:1.38%  Vol:0.8x  dn
+[13:16:15] INFO    EWJ    $  88.04 (+3.1%)  RSI: 47.6  ATR:1.82%  Vol:1.1x  dn
+[13:16:15] INFO    IEUR   $  70.15 (+1.2%)  RSI: 38.8  ATR:1.32%  Vol:0.4x  dn
+[13:16:16] INFO    AAPL   $ 329.74 (+1.0%)  RSI: 36.5  ATR:2.14%  Vol:0.9x  dn
+[13:16:16] INFO    MSFT   $ 441.22 (+4.5%)  RSI: 38.1  ATR:3.52%  Vol:0.9x  dn
+[13:16:16] INFO    MACRO TRIGGER on NVDA: taiwan
+[13:16:16] INFO    MACRO ALERT on NVDA: taiwan
+[13:16:16] INFO    NVDA   $ 137.38 (+11.4%)  RSI: 43.6  ATR:6.94%  Vol:1.2x  dn NEG
+[13:16:17] INFO    GOOGL  $ 278.37 (+4.7%)  RSI: 46.8  ATR:3.64%  Vol:0.7x  dn
+[13:16:17] INFO    META   $ 708.52 (+4.5%)  RSI: 64.2  ATR:3.75%  Vol:1.1x  up
+[13:16:17] INFO    AMZN   $ 259.77 (+3.8%)  RSI: 53.6  ATR:3.25%  Vol:0.8x  up
+[13:16:18] INFO    MACRO TRIGGER on TSLA: china
+[13:16:18] INFO    MACRO ALERT on TSLA: china
+[13:16:18] INFO    TSLA   $ 376.77 (+3.6%)  RSI: 49.7  ATR:4.89%  Vol:0.7x  dn NEG
+[13:16:18] INFO    MACRO TRIGGER on AMD: china
+[13:16:18] INFO    MACRO ALERT on AMD: china
+[13:16:18] INFO    AMD    $ 500.11 (+10.0%)  RSI: 56.1  ATR:7.39%  Vol:0.8x  up NEG
+[13:16:18] INFO    PLTR   $ 192.92 (+5.4%)  RSI: 62.0  ATR:4.45%  Vol:0.8x  up
+[13:16:19] INFO    COIN   $  92.59 (+7.0%)  RSI: 37.4  ATR:8.25%  Vol:0.8x  dn
+[13:16:19] INFO    JPM    $ 301.06 (+3.1%)  RSI: 37.4  ATR:2.50%  Vol:0.8x  dn
+[13:16:19] INFO    BAC    $  46.04 (+2.8%)  RSI: 40.8  ATR:2.49%  Vol:1.0x  dn
+[13:16:20] INFO    GS     $ 817.16 (+3.1%)  RSI: 47.6  ATR:3.10%  Vol:0.6x  dn NEG
+[13:16:20] INFO    MS     $ 167.61 (+3.9%)  RSI: 45.2  ATR:3.01%  Vol:0.7x  dn NEG
+[13:16:20] INFO    C      $ 108.52 (+2.9%)  RSI: 38.1  ATR:2.95%  Vol:0.7x  dn
+[13:16:21] INFO    XOM    $ 149.89 (+2.0%)  RSI: 33.1  ATR:2.42%  Vol:0.5x  dn
+[13:16:21] INFO    CVX    $ 196.62 (+2.0%)  RSI: 34.9  ATR:2.29%  Vol:0.6x  dn
+[13:16:22] INFO    UNH    $ 346.42 (+2.2%)  RSI: 41.9  ATR:3.38%  Vol:0.5x  dn
+[13:16:22] INFO    LLY    $1324.52 (-0.5%)  RSI: 39.7  ATR:2.64%  Vol:0.6x  dn
+[13:16:23] INFO    ABBV   $ 283.94 (-0.2%)  RSI: 44.9  ATR:2.35%  Vol:0.5x  dn
+[13:16:23] INFO    XLK    $ 164.68 (+5.2%)  RSI: 51.9  ATR:3.49%  Vol:0.8x  dn
+[13:16:23] INFO    XLF    $  54.15 (+1.9%)  RSI: 40.5  ATR:1.73%  Vol:0.8x  dn
+[13:16:23] INFO    XLE    $  58.58 (+2.4%)  RSI: 37.2  ATR:2.30%  Vol:0.8x  dn
+[13:16:24] INFO    XLV    $ 177.57 (+0.7%)  RSI: 41.9  ATR:1.76%  Vol:0.7x  dn
+[13:16:24] INFO    XBI    $ 161.50 (+3.2%)  RSI: 57.8  ATR:2.72%  Vol:0.7x  up
+[13:16:24] INFO    XRT    $  84.72 (+1.1%)  RSI: 42.4  ATR:2.20%  Vol:0.6x  dn
+[13:16:24] INFO    XLU    $  42.47 (+1.2%)  RSI: 43.6  ATR:1.53%  Vol:0.9x  dn
+[13:16:24] INFO    XLI    $ 163.44 (+2.1%)  RSI: 46.8  ATR:2.03%  Vol:0.8x  dn
+[13:16:25] INFO    XLP    $  87.87 (+0.2%)  RSI: 38.2  ATR:1.58%  Vol:0.7x  dn
+[13:16:25] INFO    TLT    $  80.67 (-1.2%)  RSI: 48.3  ATR:0.96%  Vol:1.3x  ->
+[13:16:25] INFO    GLD    $ 340.20 (+1.5%)  RSI: 46.6  ATR:2.20%  Vol:0.7x  dn
+[13:16:25] INFO    SLV    $  39.33 (+2.8%)  RSI: 43.3  ATR:4.16%  Vol:0.6x  dn
+[13:16:25] INFO    USO    $ 136.40 (+3.1%)  RSI: 47.2  ATR:3.29%  Vol:0.8x  dn
+[13:16:26] INFO    UUP    $  30.39 (-0.3%)  RSI: 70.0  ATR:0.48%  Vol:1.4x  up
+[13:16:26] INFO    IJR    $ 131.63 (+1.8%)  RSI: 41.7  ATR:1.85%  Vol:1.3x  dn
+[13:16:26] INFO    RARE   $  19.58 (+5.5%)  RSI: 60.9  ATR:4.46%  Vol:0.5x  ->
+[13:16:27] INFO    RKLB   $  55.17 (+2.6%)  RSI: 48.9  ATR:7.86%  Vol:1.5x  dn
+[13:16:27] INFO    SMCI   $  24.81 (+7.7%)  RSI: 49.5  ATR:7.75%  Vol:1.0x  dn
+[13:16:27] INFO    HOOD   $  70.86 (+9.7%)  RSI: 47.2  ATR:6.29%  Vol:1.2x  dn
+[13:16:28] INFO    AMC    $   3.65 (+4.7%)  RSI: 58.6  ATR:6.51%  Vol:0.9x  up
+[13:16:28] INFO    SOXL   $  44.15 (+22.8%)  RSI: 48.8  ATR:17.84%  Vol:1.1x  dn
+[13:16:28] INFO    SOXS   $  33.97 (-22.7%)  RSI: 40.8  ATR:27.84%  Vol:1.7x  dn
+[13:16:28] INFO    SOFI   $  12.67 (+5.8%)  RSI: 41.5  ATR:5.18%  Vol:0.9x  dn
+[13:16:29] INFO    MRNA   $ 268.55 (+21.6%)  RSI: 62.2  ATR:7.39%  Vol:5.2x  up
+[13:16:29] INFO    BABA   $  84.08 (+1.4%)  RSI: 38.7  ATR:3.28%  Vol:0.8x  dn
+[13:16:29] INFO    KTOS   $  32.26 (+2.3%)  RSI: 48.1  ATR:5.39%  Vol:0.6x  dn
+[13:16:29] INFO    FCX    $  50.35 (+4.6%)  RSI: 42.0  ATR:4.69%  Vol:0.6x  dn
+[13:16:30] INFO    EDIT   $   1.84 (+10.2%)  RSI: 46.2  ATR:8.78%  Vol:0.8x  dn
+[13:16:30] INFO    MP     $  33.46 (+2.9%)  RSI: 40.7  ATR:7.60%  Vol:1.1x  dn
+[13:16:30] INFO    GEVO   $   1.62 (+2.2%)  RSI: 54.4  ATR:6.81%  Vol:0.6x  ->
+[13:16:33] INFO  Account equity: $918,684.21 | Buying power: $3,674,736.84
+[13:16:33] WARN  Small-account mode: sizing as $2,000.00 (real equity $918,684.21) | pos cap 34%
+[13:16:33] WARN  Options-only mode ON | 14-21 DTE | ITM strike
+[13:16:33] INFO  Macro alert already sent today — skipping
+[13:16:33] INFO  
+-- Position Monitor ------------------------------------------
+[13:16:33] INFO  Syncing positions from Alpaca...
+[13:16:33] INFO  Position sync complete
+[13:16:33] ERROR   Option close failed CVX261218C00215000: 403 {"code":40310000,"message":"order has been rejected due to no available quote for symbol. please ree
+[13:16:33] INFO  Monitoring 1 open position(s)
+[13:16:33] INFO    Real-time quote CVX: $196.81
+[13:16:33] INFO  -- Monitor complete -------------------------------------------
+
+[13:16:33] INFO  Open positions: 1/3
+[13:16:33] INFO  Scanning 62 tickers | open | Regime:ranging | VIX:20.6
+[13:16:34] INFO    up SIGNAL: META [91] entry:$708.52 stop:$650.04 target:$820.16 R/R:1.91
+[13:16:34] INFO    up SIGNAL: AMZN [85] entry:$259.77 stop:$241.18 target:$295.27 R/R:1.91
+[13:16:34] INFO    up SIGNAL: PLTR [91] entry:$192.92 stop:$174.02 target:$229.00 R/R:1.91
+[13:16:34] INFO    up SIGNAL: XBI [101] entry:$161.50 stop:$151.85 target:$179.93 R/R:1.91
+[13:16:34] INFO  Scan complete: 4 signal(s) | 3 near-misses
+[13:16:34] INFO  Near-misses: MRNA 84 (ATR 7.39% (max 5.00%)) | AMC 73 (Vol 0.9x (need 1.1x)) | UUP 72 (full adjustments push below 58)
+[13:16:35] INFO  Telegram sent (198 chars) attempt 1
+[13:16:35] INFO  AI scoring XBI (LONG)...
+[13:16:35] INFO  Pattern memory: derived is_option for 31 untagged trade(s)
+[13:16:51] INFO    REJECTED LONG: score=42 skip conf=medium size=0.0x
+[13:16:51] INFO    Despite XBI showing a strong uptrend with price 5.1% above SMA50 and decent R/R of 1.91, the pattern memory is devastating: 25% win rate on 65 options trades, 0 targets hit, 28 stops hit, and the last 5 trades are ALL losses. The 1H RSI at 70.1 indicates short-term overbought conditions after today's +3.2% move, meaning entry is likely chasing. Extreme fear sentiment (F&G 25) combined with Fed hawkish posture and higher-for-longer rate signals are headwinds for biotech, which is rate-sensitive. The massive broad market rally today (SPY +3%, QQQ +4%, SOXL +22.8%) looks like a relief bounce that could easily reverse, especially with NFP on Thursday and compressed holiday week reaction window.
+[13:16:51] INFO    Pattern: With 0 targets hit across 65 options trades and 5 consecutive losses, the system has no demonstrated edge — taking this trade is capital destruction regardless of setup quality.
+[13:16:51] INFO    Risks: ['Pattern memory shows 0/65 targets hit and 25% win rate — system is broken for options', 'Last 5 trades all losses — no evidence of edge recovery', '1H RSI 70.1 overbought — chasing after a +3.2% intraday move', 'Extreme fear F&G 25 with Fed hawkish stance is bearish for rate-sensitive biotech', 'NFP Thursday with Friday market closed creates asymmetric downside risk window', 'Volume ratio only 0.75x — rally lacks volume confirmation']
+[13:16:51] WARN    FLAG: caution
+[13:16:51] INFO    Tokens: 2776in / 482out
+[13:16:51] INFO  Telegram sent (267 chars) attempt 1
+[13:16:51] INFO  AI scoring PLTR (LONG)...
+[13:16:51] INFO  Pattern memory: derived is_option for 31 untagged trade(s)
+[13:17:09] INFO    REJECTED LONG: score=40 skip conf=medium size=0.0x
+[13:17:09] INFO    Despite strong trend metrics and a 1.91 R/R ratio, multiple critical factors argue against this trade. PLTR is already up 5.44% today with 1H RSI at 75.4 (overbought on intraday), making entry at current levels a chase. The pattern memory is devastating: 25% win rate on options, 0 targets hit, 5 consecutive losses, and the learned insight explicitly says 'be stricter' — a 91 criteria score is in the same range as past losses (avg 96). Extreme fear sentiment (F&G 25), Fed higher-for-longer posture, and the broader rotation OUT of tech into cyclicals all work against a mega-cap-adjacent tech name. The stop at $174.02 represents nearly 10% downside risk, which is wide. While the broader market is having a strong day (SPY +3%, QQQ +4%), this appears to be a snapback rally rather than a sustained trend change, and PLTR's neutral headline score (+0) provides no catalyst support.
+[13:17:09] INFO    Pattern: With 25% win rate, 0 targets ever hit, and criteria scores identical between wins and losses, the scoring system has no predictive value — every signal should be treated as a likely loss until the system is recalibrated.
+[13:17:09] INFO    Risks: ['Pattern memory shows 25% win rate with 5 consecutive losses and 0 targets hit — system is broken', '1H RSI 75.4 is overbought — chasing after a 5.4% daily move', 'Major sector rotation OUT of tech into cyclicals per manual insights — fighting the tape', 'Extreme fear sentiment (25/100) and Fed higher-for-longer stance create macro headwind', '~10% stop distance on a 4.45% ATR stock means high probability of stop-out']
+[13:17:09] WARN    FLAG: caution
+[13:17:09] INFO    Tokens: 2765in / 518out
+[13:17:09] INFO  Telegram sent (267 chars) attempt 1
+[13:17:09] INFO  AI scoring META (LONG)...
+[13:17:09] INFO  Pattern memory: derived is_option for 31 untagged trade(s)
+[13:17:23] INFO    REJECTED LONG: score=52 skip conf=medium size=0.0x
+[13:17:23] INFO    Despite strong uptrend and 1.91 R/R, pattern memory is devastating: 25% win rate on options with 0 targets hit in 65 trades, last 5 all losses. RSI at 64.2 on daily and 70.1 on 1H suggests overbought short-term after a +4.52% gap day. The +4.52% move already prices in much of the upside, and entering after such a large move significantly increases the probability of mean reversion before reaching the $820 target. Fear & Greed at 25 (extreme fear) contradicts chasing a momentum long, and the noted sector rotation OUT of Mag7/tech into cyclicals directly undermines the thesis. Headline score is neutral at 0, providing no catalyst support beyond today's broad market rally.
+[13:17:23] INFO    Pattern: With 0 targets hit in 65 options trades and criteria score of 91 matching the average losing trade score of 96, high criteria scores have been unreliable predictors of success - this pattern strongly suggests skipping.
+[13:17:23] INFO    Risks: ['25% options win rate with 0 targets hit and 5 consecutive losses demands extreme selectivity', 'RSI 70.1 on 1H signals overbought after +4.52% gap - high probability of pullback before reaching target', 'Noted Mag7 rotation: all Mag7 below 50-day SMAs historically, sector rotation favoring cyclicals over tech', 'Extreme fear sentiment (F&G 25) + Fed higher-for-longer stance creates hostile backdrop for extended tech runs', 'Stop at $650.04 is 8.3% away - massive capital at risk on options with this track record']
+[13:17:23] WARN    FLAG: caution
+[13:17:23] INFO    Tokens: 2812in / 482out
+[13:17:23] INFO  Telegram sent (267 chars) attempt 1
+[13:17:23] INFO  AI scoring AMZN (LONG)...
+[13:17:23] INFO  Pattern memory: derived is_option for 31 untagged trade(s)
+[13:17:39] INFO    REJECTED LONG: score=52 skip conf=low size=0.0x
+[13:17:39] INFO    Despite AMZN's solid uptrend setup with price 1.3% above SMA50 and healthy RSI at 53.6, the pattern memory is devastating: 25% win rate on options with 0 targets hit, 5 consecutive losses, and stops hit 2x targets. The signal criteria score of 85 matches the average losing trade criteria score of 96, confirming the learned lesson that high criteria scores don't predict wins. Extreme fear sentiment (25/100) combined with Fed hawkish posture and higher-for-longer rate signals create headwinds, though the broad market rally today (+3-4% across indices) is notable. The manual insights about Mag7 stocks trading below 50-day SMAs and rotation into cyclicals directly undermine this AMZN long thesis, even though AMZN is currently above its SMA50. Volume ratio at 0.82x is below average, suggesting this move lacks conviction. Headline score is neutral at 0 with minor negative labor/regulatory headlines.
+[13:17:39] INFO    Pattern: With a 25% options win rate, 5 straight losses, and 0 targets ever hit, the system is fundamentally broken — no amount of strong criteria scores justifies taking this trade until the pattern changes.
+[13:17:39] INFO    Risks: ['Pattern memory shows 25% win rate with 5 consecutive losses and 0 targets hit', 'Major rotation out of tech into cyclicals — Mag7 below 50-day SMAs narrative', 'Extreme fear sentiment at 25/100 suggests fragile market conditions', 'Volume ratio 0.82x below average — rally lacks conviction', 'Fed hawkish posture with higher-for-longer rate signals hurts growth/tech']
+[13:17:39] WARN    FLAG: caution
+[13:17:39] INFO    Tokens: 2798in / 491out
+[13:17:40] INFO  Telegram sent (267 chars) attempt 1
+[13:17:40] INFO  
+Run complete: 0 new position(s) opened
+[13:17:40] INFO    SHA check trades.json: 200
+[13:17:41] INFO    Commit trades.json: 200
+[13:17:41] INFO    Committed trades.json to repo
+[13:17:41] INFO    SHA check feedback.json: 200
+[13:17:42] INFO    Commit feedback.json: 200
+[13:17:42] INFO    Committed feedback.json to repo
+[13:17:43] INFO    SHA check backtest_latest.json: 200
+[13:17:44] INFO    Commit backtest_latest.json: 200
+[13:17:44] INFO    Committed backtest_latest.json to repo
+[13:17:44] INFO    SHA check auto_adjust_latest.json: 200
+[13:17:45] INFO    Commit auto_adjust_latest.json: 200
+[13:17:45] INFO    Committed auto_adjust_latest.json to repo
