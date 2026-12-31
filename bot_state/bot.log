@@ -131792,3 +131792,536 @@ Run complete: 0 new position(s) opened
 [15:41:16] INFO    SHA check auto_adjust_latest.json: 200
 [15:41:17] INFO    Commit auto_adjust_latest.json: 200
 [15:41:17] INFO    Committed auto_adjust_latest.json to repo
+[15:41:17] INFO    SHA check bot.log: 200
+[15:41:21] INFO    Commit bot.log: 200
+[15:41:21] INFO    Committed bot.log to repo
+[15:41:21] INFO    SHA check watchlist.json: 200
+[15:41:23] INFO    Commit watchlist.json: 200
+[15:41:23] INFO    Committed watchlist.json to repo
+[15:41:23] INFO    SHA check research_digest.json: 200
+[15:41:24] INFO    Commit research_digest.json: 200
+[15:41:24] INFO    Committed research_digest.json to repo
+[15:41:24] INFO    SHA check fed_insights.json: 200
+[15:41:25] INFO    Commit fed_insights.json: 200
+[15:41:25] INFO    Committed fed_insights.json to repo
+[15:41:26] INFO    SHA check tg_offset.json: 200
+[15:41:27] INFO    Commit tg_offset.json: 200
+[15:41:27] INFO    Committed tg_offset.json to repo
+[15:41:27] INFO    Skip paused.json — not found at bot_state/paused.json
+[15:41:27] INFO    SHA check near_miss.json: 200
+[15:41:28] INFO    Commit near_miss.json: 200
+[15:41:28] INFO    Committed near_miss.json to repo
+[15:41:28] INFO    SHA check last_run.json: 200
+[15:41:29] INFO    Commit last_run.json: 200
+[15:41:29] INFO    Committed last_run.json to repo
+[15:41:29] INFO    SHA check risk_overrides.json: 200
+[15:41:31] INFO    Commit risk_overrides.json: 200
+[15:41:31] INFO    Committed risk_overrides.json to repo
+[15:41:31] INFO    SHA check risk_overrides_pending.json: 200
+[15:41:32] INFO    Commit risk_overrides_pending.json: 200
+[15:41:32] INFO    Committed risk_overrides_pending.json to repo
+[15:41:32] INFO    Skip risk_overrides_prev.json — not found at bot_state/risk_overrides_prev.json
+[15:41:32] INFO  State commit complete: 13/15 files
+[18:21:41] INFO  ============================================================
+[18:21:41] INFO  TRADING BOT RUN | 2026-12-29 18:21 ET | after_hours | mode=scan
+[18:21:41] INFO  Paper mode: True | Telegram: yes
+[18:21:41] INFO  ============================================================
+[18:21:41] INFO  Applied risk overrides: {'rsi_min': 45, 'rsi_max': 72, 'volume_min_mult': 1.1, 'atr_pct_max': 0.05, 'stop_loss_atr_mult': 2.2, 'take_profit_atr_mult': 4.2}
+[18:21:41] INFO  Fetching macro data...
+[18:21:43] INFO    Futures: ES=-0.40% NQ=-0.69% Gold=-1.32% -> RISK-OFF
+[18:21:43] INFO    Fed:3.88% CPI:3.7% VIX:15.6(normal) Regime:ranging
+[18:21:43] INFO    Scanning StockTwits sentiment...
+[18:21:50] INFO    Fear & Greed: 49 (neutral) +0.0 from yesterday
+[18:21:50] INFO    Market breadth: 50% above SMA50 — neutral
+[18:21:50] INFO  Fetching price data for 62 tickers...
+[18:21:50] INFO    SPY    $ 736.27 (-0.3%)  RSI: 55.3  ATR:1.48%  Vol:0.6x  up
+[18:21:51] INFO    QQQ    $ 674.72 (-0.6%)  RSI: 54.3  ATR:2.17%  Vol:0.6x  ->
+[18:21:51] INFO    IWM    $ 266.58 (-0.2%)  RSI: 48.0  ATR:1.51%  Vol:0.6x  dn
+[18:21:51] INFO    DIA    $ 503.80 (-0.1%)  RSI: 53.6  ATR:1.25%  Vol:0.6x  dn
+[18:21:52] INFO    MDY    $ 653.49 (-0.5%)  RSI: 50.2  ATR:1.35%  Vol:0.9x  dn
+[18:21:52] INFO    VXX    $  17.87 (+0.9%)  RSI: 40.2  ATR:7.88%  Vol:0.6x  dn
+[18:21:53] INFO    EEM    $  56.73 (-0.1%)  RSI: 46.3  ATR:2.01%  Vol:0.6x  dn
+[18:21:53] INFO    EFA    $  99.90 (-0.3%)  RSI: 51.9  ATR:1.09%  Vol:0.7x  dn
+[18:21:53] INFO    FXI    $  31.21 (-0.7%)  RSI: 49.9  ATR:1.30%  Vol:0.8x  dn
+[18:21:54] INFO    EWJ    $  89.66 (+0.2%)  RSI: 52.8  ATR:1.41%  Vol:0.7x  dn
+[18:21:54] INFO    IEUR   $  72.19 (-0.6%)  RSI: 51.1  ATR:1.12%  Vol:0.7x  dn
+[18:21:55] INFO    AAPL   $ 343.40 (-0.1%)  RSI: 50.6  ATR:1.84%  Vol:0.5x  dn
+[18:21:55] INFO    MSFT   $ 461.84 (-0.4%)  RSI: 47.6  ATR:2.71%  Vol:0.5x  dn
+[18:21:55] INFO    NVDA   $ 140.11 (-1.2%)  RSI: 46.2  ATR:5.69%  Vol:0.5x  dn
+[18:21:56] INFO    GOOGL  $ 285.55 (-1.6%)  RSI: 50.0  ATR:3.00%  Vol:0.7x  dn
+[18:21:56] INFO    META   $ 722.07 (-1.0%)  RSI: 63.1  ATR:3.00%  Vol:0.6x  up
+[18:21:57] INFO    AMZN   $ 273.99 (-0.0%)  RSI: 63.4  ATR:2.40%  Vol:0.5x  up
+[18:21:57] INFO    TSLA   $ 384.24 (-0.4%)  RSI: 50.8  ATR:4.03%  Vol:0.5x  up
+[18:21:58] INFO    AMD    $ 476.95 (-1.5%)  RSI: 51.1  ATR:6.46%  Vol:0.5x  dn
+[18:21:58] INFO    PLTR   $ 208.53 (+0.8%)  RSI: 68.2  ATR:3.55%  Vol:0.6x  up
+[18:21:59] INFO    COIN   $  96.40 (-1.7%)  RSI: 42.0  ATR:6.60%  Vol:0.6x  dn
+[18:21:59] INFO    JPM    $ 311.19 (-0.1%)  RSI: 48.3  ATR:1.84%  Vol:0.6x  dn
+[18:22:00] INFO    BAC    $  47.19 (-0.1%)  RSI: 49.9  ATR:1.93%  Vol:0.4x  dn
+[18:22:01] INFO    GS     $ 813.62 (-0.5%)  RSI: 46.8  ATR:2.40%  Vol:0.6x  dn
+[18:22:01] INFO    MS     $ 166.79 (-0.7%)  RSI: 44.2  ATR:2.30%  Vol:0.7x  dn
+[18:22:02] INFO    C      $ 111.68 (-0.3%)  RSI: 46.3  ATR:2.22%  Vol:0.4x  dn
+[18:22:02] INFO    XOM    $ 162.84 (+0.9%)  RSI: 56.7  ATR:1.92%  Vol:0.7x  dn
+[18:22:02] INFO    MACRO TRIGGER on CVX: oil
+[18:22:02] INFO    MACRO ALERT on CVX: oil
+[18:22:02] INFO    CVX    $ 215.13 (+0.9%)  RSI: 60.2  ATR:1.88%  Vol:0.7x  up NEG
+[18:22:03] INFO    UNH    $ 353.85 (-0.4%)  RSI: 49.2  ATR:2.70%  Vol:0.6x  dn
+[18:22:04] INFO    LLY    $1350.39 (+0.3%)  RSI: 48.5  ATR:2.21%  Vol:0.5x  dn
+[18:22:04] INFO    ABBV   $ 295.04 (+0.6%)  RSI: 60.1  ATR:1.93%  Vol:0.4x  up
+[18:22:05] INFO    XLK    $ 166.30 (-0.6%)  RSI: 52.5  ATR:2.80%  Vol:0.6x  dn
+[18:22:05] INFO    XLF    $  55.97 (-0.0%)  RSI: 54.3  ATR:1.31%  Vol:0.4x  dn
+[18:22:06] INFO    XLE    $  63.11 (+1.3%)  RSI: 59.2  ATR:1.86%  Vol:1.0x  up
+[18:22:06] INFO    XLV    $ 181.71 (+0.2%)  RSI: 54.6  ATR:1.44%  Vol:0.5x  up
+[18:22:06] INFO    XBI    $ 154.72 (-0.4%)  RSI: 46.6  ATR:2.33%  Vol:0.6x  dn
+[18:22:07] INFO    XRT    $  84.99 (-0.1%)  RSI: 45.8  ATR:1.78%  Vol:0.9x  dn
+[18:22:07] INFO    XLU    $  43.59 (-0.1%)  RSI: 58.1  ATR:1.23%  Vol:0.6x  ->
+[18:22:08] INFO    XLI    $ 169.13 (-0.3%)  RSI: 56.7  ATR:1.55%  Vol:0.5x  ->
+[18:22:08] INFO    XLP    $  89.24 (-0.1%)  RSI: 52.2  ATR:1.35%  Vol:0.4x  up
+[18:22:09] INFO    TLT    $  79.45 (-0.3%)  RSI: 41.1  ATR:0.77%  Vol:0.7x  dn
+[18:22:09] INFO    GLD    $ 324.24 (-1.5%)  RSI: 36.9  ATR:1.92%  Vol:0.9x  dn
+[18:22:09] INFO    SLV    $  37.08 (-1.7%)  RSI: 37.9  ATR:3.69%  Vol:0.8x  dn
+[18:22:10] INFO    USO    $ 133.13 (-1.7%)  RSI: 43.3  ATR:2.96%  Vol:0.9x  dn
+[18:22:10] INFO    UUP    $  29.92 (+0.5%)  RSI: 51.9  ATR:0.57%  Vol:0.7x  up
+[18:22:11] INFO    IJR    $ 133.75 (-0.2%)  RSI: 48.0  ATR:1.43%  Vol:0.8x  dn
+[18:22:11] INFO    RARE   $  18.95 (+1.7%)  RSI: 53.9  ATR:4.02%  Vol:0.5x  ->
+[18:22:11] INFO    RKLB   $  53.67 (-1.0%)  RSI: 45.5  ATR:7.48%  Vol:0.8x  dn
+[18:22:12] INFO    SMCI   $  26.34 (-1.5%)  RSI: 52.5  ATR:6.27%  Vol:0.5x  dn
+[18:22:12] INFO    HOOD   $  72.07 (-2.4%)  RSI: 47.4  ATR:5.37%  Vol:0.7x  dn
+[18:22:13] INFO    AMC    $   3.80 (+0.5%)  RSI: 59.3  ATR:6.00%  Vol:0.7x  up
+[18:22:13] INFO    SOXL   $  37.20 (-6.2%)  RSI: 44.0  ATR:17.51%  Vol:0.5x  dn
+[18:22:13] INFO    SOXS   $  38.06 (+5.3%)  RSI: 44.9  ATR:18.84%  Vol:0.6x  dn
+[18:22:14] INFO    SOFI   $  12.78 (-2.8%)  RSI: 43.2  ATR:4.43%  Vol:0.8x  dn
+[18:22:14] INFO    MRNA   $ 251.00 (+6.9%)  RSI: 56.1  ATR:7.48%  Vol:0.9x  up
+[18:22:15] INFO    BABA   $  81.68 (-1.9%)  RSI: 34.7  ATR:2.93%  Vol:1.1x  dn
+[18:22:15] INFO    KTOS   $  32.15 (-2.2%)  RSI: 45.8  ATR:5.08%  Vol:0.9x  dn
+[18:22:16] INFO    FCX    $  50.77 (-1.4%)  RSI: 44.0  ATR:3.69%  Vol:0.5x  dn
+[18:22:16] INFO    EDIT   $   1.69 (+7.6%)  RSI: 43.6  ATR:8.56%  Vol:0.8x  dn
+[18:22:16] INFO    MP     $  42.77 (+1.6%)  RSI: 63.0  ATR:7.45%  Vol:1.5x  ->
+[18:22:17] INFO    GEVO   $   1.71 (+3.0%)  RSI: 57.9  ATR:5.68%  Vol:1.1x  ->
+[18:22:19] INFO  Market after_hours — no trading. Exiting.
+[19:55:59] INFO  ============================================================
+[19:55:59] INFO  TRADING BOT RUN | 2026-12-29 19:55 ET | after_hours | mode=scan
+[19:55:59] INFO  Paper mode: True | Telegram: yes
+[19:55:59] INFO  ============================================================
+[19:55:59] INFO  Applied risk overrides: {'rsi_min': 45, 'rsi_max': 72, 'volume_min_mult': 1.1, 'atr_pct_max': 0.05, 'stop_loss_atr_mult': 2.2, 'take_profit_atr_mult': 4.2}
+[19:55:59] INFO  Fetching macro data...
+[19:56:02] INFO    Futures: ES=-0.37% NQ=-0.58% Gold=-1.30% -> MILDLY-RISK-OFF
+[19:56:02] INFO    Fed:3.88% CPI:3.7% VIX:15.6(normal) Regime:ranging
+[19:56:02] INFO    Scanning StockTwits sentiment...
+[19:56:08] INFO    Fear & Greed: 49 (neutral) +0.0 from yesterday
+[19:56:08] INFO    Market breadth: 50% above SMA50 — neutral
+[19:56:08] INFO  Fetching price data for 62 tickers...
+[19:56:08] INFO    SPY    $ 736.27 (-0.3%)  RSI: 55.3  ATR:1.48%  Vol:0.6x  up
+[19:56:08] INFO    QQQ    $ 674.72 (-0.6%)  RSI: 54.3  ATR:2.17%  Vol:0.6x  ->
+[19:56:08] INFO    IWM    $ 266.58 (-0.2%)  RSI: 48.0  ATR:1.51%  Vol:0.6x  dn
+[19:56:08] INFO    DIA    $ 503.80 (-0.1%)  RSI: 53.6  ATR:1.25%  Vol:0.6x  dn
+[19:56:09] INFO    MDY    $ 653.49 (-0.5%)  RSI: 50.2  ATR:1.35%  Vol:0.9x  dn
+[19:56:09] INFO    VXX    $  17.87 (+0.9%)  RSI: 40.2  ATR:7.88%  Vol:0.6x  dn
+[19:56:09] INFO    EEM    $  56.73 (-0.1%)  RSI: 46.3  ATR:2.01%  Vol:0.6x  dn
+[19:56:09] INFO    EFA    $  99.90 (-0.3%)  RSI: 51.9  ATR:1.09%  Vol:0.7x  dn
+[19:56:10] INFO    FXI    $  31.21 (-0.7%)  RSI: 49.9  ATR:1.30%  Vol:0.8x  dn
+[19:56:10] INFO    EWJ    $  89.66 (+0.2%)  RSI: 52.8  ATR:1.41%  Vol:0.7x  dn
+[19:56:10] INFO    IEUR   $  72.19 (-0.6%)  RSI: 51.1  ATR:1.12%  Vol:0.7x  dn
+[19:56:10] INFO    AAPL   $ 343.40 (-0.1%)  RSI: 50.6  ATR:1.84%  Vol:0.5x  dn
+[19:56:10] INFO    MSFT   $ 461.84 (-0.4%)  RSI: 47.6  ATR:2.71%  Vol:0.5x  dn
+[19:56:11] INFO    NVDA   $ 140.11 (-1.2%)  RSI: 46.2  ATR:5.69%  Vol:0.5x  dn
+[19:56:11] INFO    GOOGL  $ 285.55 (-1.6%)  RSI: 50.0  ATR:3.00%  Vol:0.7x  dn
+[19:56:11] INFO    META   $ 722.07 (-1.0%)  RSI: 63.1  ATR:3.00%  Vol:0.6x  up
+[19:56:12] INFO    AMZN   $ 273.99 (-0.0%)  RSI: 63.4  ATR:2.40%  Vol:0.5x  up
+[19:56:12] INFO    TSLA   $ 384.24 (-0.4%)  RSI: 50.8  ATR:4.03%  Vol:0.5x  up
+[19:56:12] INFO    AMD    $ 476.95 (-1.5%)  RSI: 51.1  ATR:6.46%  Vol:0.5x  dn
+[19:56:12] INFO    PLTR   $ 208.53 (+0.8%)  RSI: 68.2  ATR:3.55%  Vol:0.6x  up
+[19:56:12] INFO    COIN   $  96.40 (-1.7%)  RSI: 42.0  ATR:6.60%  Vol:0.6x  dn
+[19:56:13] INFO    JPM    $ 311.19 (-0.1%)  RSI: 48.3  ATR:1.84%  Vol:0.6x  dn
+[19:56:13] INFO    BAC    $  47.19 (-0.1%)  RSI: 49.9  ATR:1.93%  Vol:0.4x  dn
+[19:56:13] INFO    GS     $ 813.62 (-0.5%)  RSI: 46.8  ATR:2.40%  Vol:0.6x  dn
+[19:56:14] INFO    MS     $ 166.79 (-0.7%)  RSI: 44.2  ATR:2.30%  Vol:0.7x  dn
+[19:56:14] INFO    C      $ 111.68 (-0.3%)  RSI: 46.3  ATR:2.22%  Vol:0.4x  dn
+[19:56:14] INFO    XOM    $ 162.84 (+0.9%)  RSI: 56.7  ATR:1.92%  Vol:0.7x  dn
+[19:56:15] INFO    CVX    $ 215.13 (+0.9%)  RSI: 60.2  ATR:1.88%  Vol:0.7x  up
+[19:56:15] INFO    UNH    $ 353.85 (-0.4%)  RSI: 49.2  ATR:2.70%  Vol:0.6x  dn
+[19:56:16] INFO    LLY    $1350.39 (+0.3%)  RSI: 48.5  ATR:2.21%  Vol:0.5x  dn
+[19:56:16] INFO    ABBV   $ 295.04 (+0.6%)  RSI: 60.1  ATR:1.93%  Vol:0.4x  up
+[19:56:16] INFO    XLK    $ 166.30 (-0.6%)  RSI: 52.5  ATR:2.80%  Vol:0.6x  dn
+[19:56:16] INFO    XLF    $  55.97 (-0.0%)  RSI: 54.3  ATR:1.31%  Vol:0.4x  dn
+[19:56:17] INFO    XLE    $  63.11 (+1.3%)  RSI: 59.2  ATR:1.86%  Vol:1.0x  up
+[19:56:17] INFO    XLV    $ 181.71 (+0.2%)  RSI: 54.6  ATR:1.44%  Vol:0.5x  up
+[19:56:17] INFO    XBI    $ 154.72 (-0.4%)  RSI: 46.6  ATR:2.33%  Vol:0.6x  dn
+[19:56:17] INFO    XRT    $  84.99 (-0.1%)  RSI: 45.8  ATR:1.78%  Vol:0.9x  dn
+[19:56:17] INFO    XLU    $  43.59 (-0.1%)  RSI: 58.1  ATR:1.23%  Vol:0.6x  ->
+[19:56:17] INFO    XLI    $ 169.13 (-0.3%)  RSI: 56.7  ATR:1.55%  Vol:0.5x  ->
+[19:56:18] INFO    XLP    $  89.24 (-0.1%)  RSI: 52.2  ATR:1.35%  Vol:0.4x  up
+[19:56:18] INFO    TLT    $  79.45 (-0.3%)  RSI: 41.1  ATR:0.77%  Vol:0.7x  dn
+[19:56:18] INFO    GLD    $ 324.24 (-1.5%)  RSI: 36.9  ATR:1.92%  Vol:0.9x  dn
+[19:56:18] INFO    SLV    $  37.08 (-1.7%)  RSI: 37.9  ATR:3.69%  Vol:0.8x  dn
+[19:56:18] INFO    USO    $ 133.13 (-1.7%)  RSI: 43.3  ATR:2.96%  Vol:0.9x  dn
+[19:56:18] INFO    UUP    $  29.92 (+0.5%)  RSI: 51.9  ATR:0.57%  Vol:0.7x  up
+[19:56:19] INFO    IJR    $ 133.75 (-0.2%)  RSI: 48.0  ATR:1.43%  Vol:0.8x  dn
+[19:56:19] INFO    RARE   $  18.95 (+1.7%)  RSI: 53.9  ATR:4.02%  Vol:0.5x  ->
+[19:56:19] INFO    RKLB   $  53.67 (-1.0%)  RSI: 45.5  ATR:7.48%  Vol:0.8x  dn
+[19:56:19] INFO    SMCI   $  26.34 (-1.5%)  RSI: 52.5  ATR:6.27%  Vol:0.5x  dn
+[19:56:20] INFO    HOOD   $  72.07 (-2.4%)  RSI: 47.4  ATR:5.37%  Vol:0.7x  dn
+[19:56:20] INFO    AMC    $   3.80 (+0.5%)  RSI: 59.3  ATR:6.00%  Vol:0.7x  up
+[19:56:20] INFO    SOXL   $  37.20 (-6.2%)  RSI: 44.0  ATR:17.51%  Vol:0.5x  dn
+[19:56:20] INFO    SOXS   $  38.06 (+5.3%)  RSI: 44.9  ATR:18.84%  Vol:0.6x  dn
+[19:56:20] INFO    SOFI   $  12.78 (-2.8%)  RSI: 43.2  ATR:4.43%  Vol:0.8x  dn
+[19:56:21] INFO    MRNA   $ 251.00 (+6.9%)  RSI: 56.1  ATR:7.48%  Vol:0.9x  up
+[19:56:21] INFO    BABA   $  81.68 (-1.9%)  RSI: 34.7  ATR:2.93%  Vol:1.1x  dn
+[19:56:21] INFO    KTOS   $  32.15 (-2.2%)  RSI: 45.8  ATR:5.08%  Vol:0.9x  dn
+[19:56:22] INFO    FCX    $  50.77 (-1.4%)  RSI: 44.0  ATR:3.69%  Vol:0.5x  dn
+[19:56:22] INFO    EDIT   $   1.69 (+7.6%)  RSI: 43.6  ATR:8.56%  Vol:0.8x  dn
+[19:56:23] INFO    MP     $  42.77 (+1.6%)  RSI: 63.0  ATR:7.45%  Vol:1.5x  ->
+[19:56:23] INFO    GEVO   $   1.71 (+3.0%)  RSI: 57.9  ATR:5.68%  Vol:1.1x  ->
+[19:56:26] INFO  Market after_hours — no trading. Exiting.
+[22:59:33] INFO  ============================================================
+[22:59:33] INFO  TRADING BOT RUN | 2026-12-29 22:59 ET | closed | mode=scan
+[22:59:33] INFO  Paper mode: True | Telegram: yes
+[22:59:33] INFO  ============================================================
+[22:59:33] INFO  Applied risk overrides: {'rsi_min': 45, 'rsi_max': 72, 'volume_min_mult': 1.1, 'atr_pct_max': 0.05, 'stop_loss_atr_mult': 2.2, 'take_profit_atr_mult': 4.2}
+[22:59:33] INFO  Keep-alive run — market closed, exiting cleanly
+[18:33:35] INFO  ============================================================
+[18:33:35] INFO  TRADING BOT RUN | 2026-12-30 18:33 ET | after_hours | mode=scan
+[18:33:35] INFO  Paper mode: True | Telegram: yes
+[18:33:35] INFO  ============================================================
+[18:33:35] INFO  Applied risk overrides: {'rsi_min': 45, 'rsi_max': 72, 'volume_min_mult': 1.1, 'atr_pct_max': 0.05, 'stop_loss_atr_mult': 2.2, 'take_profit_atr_mult': 4.2}
+[18:33:35] INFO  Fetching macro data...
+[18:33:37] INFO    Futures: ES=+0.00% NQ=+0.00% Gold=+0.00% -> NEUTRAL
+[18:33:37] INFO    Fed:3.88% CPI:3.7% VIX:16.8(normal) Regime:ranging
+[18:33:37] INFO    Scanning StockTwits sentiment...
+[18:33:44] INFO    Fear & Greed: 44 (fear) +0.0 from yesterday
+[18:33:44] INFO    Market breadth: 50% above SMA50 — neutral
+[18:33:44] INFO  Fetching price data for 62 tickers...
+[18:33:45] INFO    SPY    $ 729.61 (-0.9%)  RSI: 51.5  ATR:1.48%  Vol:1.0x  dn
+[18:33:45] INFO    QQQ    $ 669.63 (-0.8%)  RSI: 52.2  ATR:2.16%  Vol:0.7x  ->
+[18:33:45] INFO    IWM    $ 262.45 (-1.5%)  RSI: 42.3  ATR:1.57%  Vol:0.8x  dn
+[18:33:46] INFO    DIA    $ 498.80 (-1.0%)  RSI: 48.8  ATR:1.26%  Vol:0.7x  dn
+[18:33:46] INFO    MDY    $ 646.84 (-1.0%)  RSI: 45.9  ATR:1.37%  Vol:0.5x  dn
+[18:33:46] INFO    VXX    $  18.18 (+1.7%)  RSI: 41.8  ATR:7.50%  Vol:0.7x  dn
+[18:33:47] INFO    EEM    $  56.37 (-0.6%)  RSI: 44.7  ATR:1.97%  Vol:0.8x  dn
+[18:33:47] INFO    EFA    $  99.51 (-0.4%)  RSI: 49.9  ATR:1.06%  Vol:1.0x  dn
+[18:33:47] INFO    FXI    $  31.45 (+0.8%)  RSI: 53.1  ATR:1.32%  Vol:1.1x  dn
+[18:33:48] INFO    EWJ    $  89.78 (+0.1%)  RSI: 53.3  ATR:1.36%  Vol:0.7x  dn
+[18:33:48] INFO    IEUR   $  71.82 (-0.5%)  RSI: 48.8  ATR:1.10%  Vol:0.2x  dn
+[18:33:48] INFO    AAPL   $ 339.98 (-1.0%)  RSI: 46.8  ATR:1.84%  Vol:0.7x  dn
+[18:33:49] INFO    MSFT   $ 462.17 (+0.1%)  RSI: 47.7  ATR:2.66%  Vol:0.6x  dn
+[18:33:49] INFO    NVDA   $ 136.67 (-2.5%)  RSI: 43.8  ATR:5.69%  Vol:0.6x  dn
+[18:33:49] INFO    GOOGL  $ 282.05 (-1.2%)  RSI: 47.4  ATR:2.97%  Vol:0.7x  dn
+[18:33:50] INFO    META   $ 705.19 (-2.3%)  RSI: 57.0  ATR:3.09%  Vol:0.8x  up
+[18:33:50] INFO    AMZN   $ 271.84 (-0.8%)  RSI: 60.4  ATR:2.39%  Vol:0.7x  up
+[18:33:50] INFO    TSLA   $ 387.54 (+0.9%)  RSI: 52.4  ATR:3.86%  Vol:0.6x  up
+[18:33:51] INFO    AMD    $ 473.05 (-0.8%)  RSI: 50.3  ATR:6.34%  Vol:0.6x  dn
+[18:33:51] INFO    PLTR   $ 212.92 (+2.1%)  RSI: 70.6  ATR:3.50%  Vol:1.2x  up
+[18:33:52] INFO    COIN   $  93.30 (-3.2%)  RSI: 39.5  ATR:6.80%  Vol:0.7x  dn
+[18:33:52] INFO    JPM    $ 308.22 (-1.0%)  RSI: 45.0  ATR:1.81%  Vol:0.6x  dn
+[18:33:52] INFO    BAC    $  46.70 (-1.0%)  RSI: 46.1  ATR:1.90%  Vol:0.4x  dn
+[18:33:53] INFO    GS     $ 803.22 (-1.3%)  RSI: 43.5  ATR:2.41%  Vol:0.5x  dn
+[18:33:53] INFO    MS     $ 164.37 (-1.5%)  RSI: 40.6  ATR:2.31%  Vol:0.7x  dn
+[18:33:54] INFO    C      $ 110.65 (-0.9%)  RSI: 43.7  ATR:2.16%  Vol:0.5x  dn
+[18:33:54] INFO    XOM    $ 161.81 (-0.6%)  RSI: 54.5  ATR:1.86%  Vol:0.8x  dn
+[18:33:54] INFO    CVX    $ 213.12 (-0.9%)  RSI: 56.9  ATR:1.84%  Vol:0.6x  up
+[18:33:55] INFO    UNH    $ 349.50 (-1.2%)  RSI: 45.8  ATR:2.65%  Vol:0.6x  dn
+[18:33:55] INFO    LLY    $1339.25 (-0.8%)  RSI: 45.5  ATR:2.19%  Vol:0.5x  dn
+[18:33:56] INFO    ABBV   $ 291.99 (-1.0%)  RSI: 54.5  ATR:1.93%  Vol:0.5x  up
+[18:33:56] INFO    XLK    $ 165.25 (-0.6%)  RSI: 51.1  ATR:2.77%  Vol:0.9x  dn
+[18:33:56] INFO    XLF    $  55.43 (-1.0%)  RSI: 49.9  ATR:1.30%  Vol:0.5x  dn
+[18:33:57] INFO    XLE    $  62.67 (-0.7%)  RSI: 56.7  ATR:1.81%  Vol:0.6x  dn
+[18:33:57] INFO    XLV    $ 180.70 (-0.6%)  RSI: 51.5  ATR:1.45%  Vol:0.7x  dn
+[18:33:57] INFO    XBI    $ 152.63 (-1.4%)  RSI: 43.0  ATR:2.41%  Vol:1.0x  dn
+[18:33:58] INFO    XRT    $  83.32 (-2.0%)  RSI: 39.7  ATR:1.83%  Vol:1.0x  dn
+[18:33:58] INFO    XLU    $  43.00 (-1.4%)  RSI: 50.4  ATR:1.28%  Vol:0.6x  ->
+[18:33:58] INFO    XLI    $ 167.89 (-0.7%)  RSI: 53.7  ATR:1.54%  Vol:0.6x  ->
+[18:33:59] INFO    XLP    $  88.10 (-1.3%)  RSI: 45.8  ATR:1.36%  Vol:0.6x  dn
+[18:33:59] INFO    TLT    $  79.17 (-0.4%)  RSI: 38.6  ATR:0.74%  Vol:0.8x  dn
+[18:33:59] INFO    GLD    $ 322.23 (-0.6%)  RSI: 35.6  ATR:1.89%  Vol:0.7x  dn
+[18:34:00] INFO    SLV    $  36.42 (-1.8%)  RSI: 35.9  ATR:3.69%  Vol:1.0x  dn
+[18:34:00] INFO    USO    $ 130.31 (-2.1%)  RSI: 40.1  ATR:3.05%  Vol:1.3x  dn
+[18:34:00] INFO    UUP    $  29.96 (+0.1%)  RSI: 53.0  ATR:0.55%  Vol:0.6x  up
+[18:34:01] INFO    IJR    $ 131.66 (-1.6%)  RSI: 41.9  ATR:1.49%  Vol:0.9x  dn
+[18:34:01] INFO    RARE   $  18.63 (-1.7%)  RSI: 50.9  ATR:4.07%  Vol:0.7x  ->
+[18:34:01] INFO    RKLB   $  53.46 (-0.4%)  RSI: 45.1  ATR:7.35%  Vol:0.8x  dn
+[18:34:02] INFO    SMCI   $  26.07 (-1.0%)  RSI: 51.5  ATR:6.11%  Vol:0.5x  dn
+[18:34:02] INFO    HOOD   $  70.28 (-2.5%)  RSI: 44.7  ATR:5.48%  Vol:0.7x  dn
+[18:34:02] INFO    AMC    $   3.73 (-1.8%)  RSI: 56.8  ATR:5.97%  Vol:0.6x  up
+[18:34:03] INFO    SOXL   $  35.42 (-4.8%)  RSI: 42.7  ATR:17.71%  Vol:0.7x  dn
+[18:34:03] INFO    SOXS   $  39.85 (+4.7%)  RSI: 46.7  ATR:17.30%  Vol:0.7x  dn
+[18:34:04] INFO    SOFI   $  12.70 (-0.6%)  RSI: 42.4  ATR:4.33%  Vol:0.8x  dn
+[18:34:04] INFO    MRNA   $ 259.88 (+3.5%)  RSI: 59.4  ATR:7.11%  Vol:0.7x  up
+[18:34:04] INFO    BABA   $  81.58 (-0.1%)  RSI: 34.5  ATR:2.86%  Vol:1.3x  dn
+[18:34:05] INFO    KTOS   $  32.31 (+0.5%)  RSI: 46.6  ATR:4.94%  Vol:0.9x  dn
+[18:34:05] INFO    FCX    $  50.03 (-1.5%)  RSI: 41.8  ATR:3.67%  Vol:0.6x  dn
+[18:34:06] INFO    EDIT   $   1.59 (-5.9%)  RSI: 39.7  ATR:8.99%  Vol:0.7x  dn
+[18:34:06] INFO    MP     $  42.05 (-1.7%)  RSI: 60.6  ATR:7.30%  Vol:0.7x  ->
+[18:34:07] INFO    GEVO   $   1.72 (+0.3%)  RSI: 58.2  ATR:5.63%  Vol:1.3x  ->
+[18:34:09] INFO  Market after_hours — no trading. Exiting.
+[18:34:45] INFO  ============================================================
+[18:34:45] INFO  TRADING BOT RUN | 2026-12-30 18:34 ET | after_hours | mode=scan
+[18:34:45] INFO  Paper mode: True | Telegram: yes
+[18:34:45] INFO  ============================================================
+[18:34:45] INFO  Applied risk overrides: {'rsi_min': 45, 'rsi_max': 72, 'volume_min_mult': 1.1, 'atr_pct_max': 0.05, 'stop_loss_atr_mult': 2.2, 'take_profit_atr_mult': 4.2}
+[18:34:45] INFO  Fetching macro data...
+[18:34:47] INFO    Futures: ES=+0.00% NQ=+0.00% Gold=+0.00% -> NEUTRAL
+[18:34:47] INFO    Fed:3.88% CPI:3.7% VIX:16.8(normal) Regime:ranging
+[18:34:47] INFO    Scanning StockTwits sentiment...
+[18:34:52] INFO    Fear & Greed: 44 (fear) +0.0 from yesterday
+[18:34:52] INFO    Market breadth: 50% above SMA50 — neutral
+[18:34:52] INFO  Fetching price data for 62 tickers...
+[18:34:53] INFO    SPY    $ 729.61 (-0.9%)  RSI: 51.5  ATR:1.48%  Vol:1.0x  dn
+[18:34:53] INFO    QQQ    $ 669.63 (-0.8%)  RSI: 52.2  ATR:2.16%  Vol:0.7x  ->
+[18:34:53] INFO    IWM    $ 262.45 (-1.5%)  RSI: 42.3  ATR:1.57%  Vol:0.8x  dn
+[18:34:54] INFO    DIA    $ 498.80 (-1.0%)  RSI: 48.8  ATR:1.26%  Vol:0.7x  dn
+[18:34:54] INFO    MDY    $ 646.84 (-1.0%)  RSI: 45.9  ATR:1.37%  Vol:0.5x  dn
+[18:34:54] INFO    VXX    $  18.18 (+1.7%)  RSI: 41.8  ATR:7.50%  Vol:0.7x  dn
+[18:34:54] INFO    EEM    $  56.37 (-0.6%)  RSI: 44.7  ATR:1.97%  Vol:0.8x  dn
+[18:34:54] INFO    EFA    $  99.51 (-0.4%)  RSI: 49.9  ATR:1.06%  Vol:1.0x  dn
+[18:34:55] INFO    FXI    $  31.45 (+0.8%)  RSI: 53.1  ATR:1.32%  Vol:1.1x  dn
+[18:34:55] INFO    EWJ    $  89.78 (+0.1%)  RSI: 53.3  ATR:1.36%  Vol:0.7x  dn
+[18:34:55] INFO    IEUR   $  71.82 (-0.5%)  RSI: 48.8  ATR:1.10%  Vol:0.2x  dn
+[18:34:56] INFO    AAPL   $ 339.98 (-1.0%)  RSI: 46.8  ATR:1.84%  Vol:0.7x  dn
+[18:34:56] INFO    MSFT   $ 462.17 (+0.1%)  RSI: 47.7  ATR:2.66%  Vol:0.6x  dn
+[18:34:56] INFO    NVDA   $ 136.67 (-2.5%)  RSI: 43.8  ATR:5.69%  Vol:0.6x  dn
+[18:34:56] INFO    GOOGL  $ 282.05 (-1.2%)  RSI: 47.4  ATR:2.97%  Vol:0.7x  dn
+[18:34:57] INFO    META   $ 705.19 (-2.3%)  RSI: 57.0  ATR:3.09%  Vol:0.8x  up
+[18:34:57] INFO    AMZN   $ 271.84 (-0.8%)  RSI: 60.4  ATR:2.39%  Vol:0.7x  up
+[18:34:57] INFO    TSLA   $ 387.54 (+0.9%)  RSI: 52.4  ATR:3.86%  Vol:0.6x  up
+[18:34:57] INFO    AMD    $ 473.05 (-0.8%)  RSI: 50.3  ATR:6.34%  Vol:0.6x  dn
+[18:34:57] INFO    PLTR   $ 212.92 (+2.1%)  RSI: 70.6  ATR:3.50%  Vol:1.2x  up
+[18:34:58] INFO    COIN   $  93.30 (-3.2%)  RSI: 39.5  ATR:6.80%  Vol:0.7x  dn
+[18:34:58] INFO    JPM    $ 308.22 (-1.0%)  RSI: 45.0  ATR:1.81%  Vol:0.6x  dn
+[18:34:58] INFO    BAC    $  46.70 (-1.0%)  RSI: 46.1  ATR:1.90%  Vol:0.4x  dn
+[18:34:58] INFO    GS     $ 803.22 (-1.3%)  RSI: 43.5  ATR:2.41%  Vol:0.5x  dn
+[18:34:59] INFO    MS     $ 164.37 (-1.5%)  RSI: 40.6  ATR:2.31%  Vol:0.7x  dn
+[18:34:59] INFO    C      $ 110.65 (-0.9%)  RSI: 43.7  ATR:2.16%  Vol:0.5x  dn
+[18:34:59] INFO    XOM    $ 161.81 (-0.6%)  RSI: 54.5  ATR:1.86%  Vol:0.8x  dn
+[18:35:00] INFO    CVX    $ 213.12 (-0.9%)  RSI: 56.9  ATR:1.84%  Vol:0.6x  up
+[18:35:00] INFO    UNH    $ 349.50 (-1.2%)  RSI: 45.8  ATR:2.65%  Vol:0.6x  dn
+[18:35:01] INFO    LLY    $1339.25 (-0.8%)  RSI: 45.5  ATR:2.19%  Vol:0.5x  dn
+[18:35:01] INFO    ABBV   $ 291.99 (-1.0%)  RSI: 54.5  ATR:1.93%  Vol:0.5x  up
+[18:35:01] INFO    XLK    $ 165.25 (-0.6%)  RSI: 51.1  ATR:2.77%  Vol:0.9x  dn
+[18:35:01] INFO    XLF    $  55.43 (-1.0%)  RSI: 49.9  ATR:1.30%  Vol:0.5x  dn
+[18:35:01] INFO    XLE    $  62.67 (-0.7%)  RSI: 56.7  ATR:1.81%  Vol:0.6x  dn
+[18:35:01] INFO    XLV    $ 180.70 (-0.6%)  RSI: 51.5  ATR:1.45%  Vol:0.7x  dn
+[18:35:02] INFO    XBI    $ 152.63 (-1.4%)  RSI: 43.0  ATR:2.41%  Vol:1.0x  dn
+[18:35:02] INFO    XRT    $  83.32 (-2.0%)  RSI: 39.7  ATR:1.83%  Vol:1.0x  dn
+[18:35:02] INFO    XLU    $  43.00 (-1.4%)  RSI: 50.4  ATR:1.28%  Vol:0.6x  ->
+[18:35:02] INFO    XLI    $ 167.89 (-0.7%)  RSI: 53.7  ATR:1.54%  Vol:0.6x  ->
+[18:35:03] INFO    XLP    $  88.10 (-1.3%)  RSI: 45.8  ATR:1.36%  Vol:0.6x  dn
+[18:35:03] INFO    TLT    $  79.17 (-0.4%)  RSI: 38.6  ATR:0.74%  Vol:0.8x  dn
+[18:35:03] INFO    GLD    $ 322.23 (-0.6%)  RSI: 35.6  ATR:1.89%  Vol:0.7x  dn
+[18:35:03] INFO    SLV    $  36.42 (-1.8%)  RSI: 35.9  ATR:3.69%  Vol:1.0x  dn
+[18:35:03] INFO    USO    $ 130.31 (-2.1%)  RSI: 40.1  ATR:3.05%  Vol:1.3x  dn
+[18:35:03] INFO    UUP    $  29.96 (+0.1%)  RSI: 53.0  ATR:0.55%  Vol:0.6x  up
+[18:35:04] INFO    IJR    $ 131.66 (-1.6%)  RSI: 41.9  ATR:1.49%  Vol:0.9x  dn
+[18:35:04] INFO    RARE   $  18.63 (-1.7%)  RSI: 50.9  ATR:4.07%  Vol:0.7x  ->
+[18:35:04] INFO    RKLB   $  53.46 (-0.4%)  RSI: 45.1  ATR:7.35%  Vol:0.8x  dn
+[18:35:04] INFO    SMCI   $  26.07 (-1.0%)  RSI: 51.5  ATR:6.11%  Vol:0.5x  dn
+[18:35:04] INFO    HOOD   $  70.28 (-2.5%)  RSI: 44.7  ATR:5.48%  Vol:0.7x  dn
+[18:35:05] INFO    AMC    $   3.73 (-1.8%)  RSI: 56.8  ATR:5.97%  Vol:0.6x  up
+[18:35:05] INFO    SOXL   $  35.42 (-4.8%)  RSI: 42.7  ATR:17.71%  Vol:0.7x  dn
+[18:35:05] INFO    SOXS   $  39.85 (+4.7%)  RSI: 46.7  ATR:17.30%  Vol:0.7x  dn
+[18:35:05] INFO    SOFI   $  12.70 (-0.6%)  RSI: 42.4  ATR:4.33%  Vol:0.8x  dn
+[18:35:06] INFO    MRNA   $ 259.88 (+3.5%)  RSI: 59.4  ATR:7.11%  Vol:0.7x  up
+[18:35:06] INFO    BABA   $  81.58 (-0.1%)  RSI: 34.5  ATR:2.86%  Vol:1.3x  dn
+[18:35:06] INFO    KTOS   $  32.31 (+0.5%)  RSI: 46.6  ATR:4.94%  Vol:0.9x  dn
+[18:35:06] INFO    FCX    $  50.03 (-1.5%)  RSI: 41.8  ATR:3.67%  Vol:0.6x  dn
+[18:35:06] INFO    EDIT   $   1.59 (-5.9%)  RSI: 39.7  ATR:8.99%  Vol:0.7x  dn
+[18:35:07] INFO    MP     $  42.05 (-1.7%)  RSI: 60.6  ATR:7.30%  Vol:0.7x  ->
+[18:35:07] INFO    GEVO   $   1.72 (+0.3%)  RSI: 58.2  ATR:5.63%  Vol:1.3x  ->
+[18:35:09] INFO  Market after_hours — no trading. Exiting.
+[19:16:53] INFO  ============================================================
+[19:16:53] INFO  TRADING BOT RUN | 2026-12-30 19:16 ET | after_hours | mode=scan
+[19:16:53] INFO  Paper mode: True | Telegram: yes
+[19:16:53] INFO  ============================================================
+[19:16:53] INFO  Applied risk overrides: {'rsi_min': 45, 'rsi_max': 72, 'volume_min_mult': 1.1, 'atr_pct_max': 0.05, 'stop_loss_atr_mult': 2.2, 'take_profit_atr_mult': 4.2}
+[19:16:53] INFO  Fetching macro data...
+[19:16:55] INFO    Futures: ES=+0.00% NQ=+0.00% Gold=+0.00% -> NEUTRAL
+[19:16:55] INFO    Fed:3.88% CPI:3.7% VIX:16.8(normal) Regime:ranging
+[19:16:55] INFO    Scanning StockTwits sentiment...
+[19:17:03] INFO    Fear & Greed: 44 (fear) +0.0 from yesterday
+[19:17:03] INFO    Market breadth: 50% above SMA50 — neutral
+[19:17:03] INFO  Fetching price data for 62 tickers...
+[19:17:03] INFO    SPY    $ 729.61 (-0.9%)  RSI: 51.5  ATR:1.48%  Vol:1.0x  dn
+[19:17:03] INFO    QQQ    $ 669.63 (-0.8%)  RSI: 52.2  ATR:2.16%  Vol:0.7x  ->
+[19:17:04] INFO    IWM    $ 262.45 (-1.5%)  RSI: 42.3  ATR:1.57%  Vol:0.8x  dn
+[19:17:04] INFO    DIA    $ 498.80 (-1.0%)  RSI: 48.8  ATR:1.26%  Vol:0.7x  dn
+[19:17:05] INFO    MDY    $ 646.84 (-1.0%)  RSI: 45.9  ATR:1.37%  Vol:0.5x  dn
+[19:17:05] INFO    VXX    $  18.18 (+1.7%)  RSI: 41.8  ATR:7.50%  Vol:0.7x  dn
+[19:17:06] INFO    EEM    $  56.37 (-0.6%)  RSI: 44.7  ATR:1.97%  Vol:0.8x  dn
+[19:17:06] INFO    EFA    $  99.51 (-0.4%)  RSI: 49.9  ATR:1.06%  Vol:1.0x  dn
+[19:17:07] INFO    FXI    $  31.45 (+0.8%)  RSI: 53.1  ATR:1.32%  Vol:1.1x  dn
+[19:17:07] INFO    EWJ    $  89.78 (+0.1%)  RSI: 53.3  ATR:1.36%  Vol:0.7x  dn
+[19:17:07] INFO    IEUR   $  71.82 (-0.5%)  RSI: 48.8  ATR:1.10%  Vol:0.2x  dn
+[19:17:08] INFO    AAPL   $ 339.98 (-1.0%)  RSI: 46.8  ATR:1.84%  Vol:0.7x  dn
+[19:17:08] INFO    MSFT   $ 462.17 (+0.1%)  RSI: 47.7  ATR:2.66%  Vol:0.6x  dn
+[19:17:09] INFO    NVDA   $ 136.67 (-2.5%)  RSI: 43.8  ATR:5.69%  Vol:0.6x  dn
+[19:17:09] INFO    GOOGL  $ 282.05 (-1.2%)  RSI: 47.4  ATR:2.97%  Vol:0.7x  dn
+[19:17:10] INFO    META   $ 705.19 (-2.3%)  RSI: 57.0  ATR:3.09%  Vol:0.8x  up
+[19:17:10] INFO    AMZN   $ 271.84 (-0.8%)  RSI: 60.4  ATR:2.39%  Vol:0.7x  up
+[19:17:11] INFO    TSLA   $ 387.54 (+0.9%)  RSI: 52.4  ATR:3.86%  Vol:0.6x  up
+[19:17:11] INFO    AMD    $ 473.05 (-0.8%)  RSI: 50.3  ATR:6.34%  Vol:0.6x  dn
+[19:17:12] INFO    PLTR   $ 212.92 (+2.1%)  RSI: 70.6  ATR:3.50%  Vol:1.2x  up
+[19:17:12] INFO    COIN   $  93.30 (-3.2%)  RSI: 39.5  ATR:6.80%  Vol:0.7x  dn
+[19:17:13] INFO    JPM    $ 308.22 (-1.0%)  RSI: 45.0  ATR:1.81%  Vol:0.6x  dn
+[19:17:13] INFO    BAC    $  46.70 (-1.0%)  RSI: 46.1  ATR:1.90%  Vol:0.4x  dn
+[19:17:14] INFO    GS     $ 803.22 (-1.3%)  RSI: 43.5  ATR:2.41%  Vol:0.5x  dn
+[19:17:14] INFO    MS     $ 164.37 (-1.5%)  RSI: 40.6  ATR:2.31%  Vol:0.7x  dn
+[19:17:15] INFO    C      $ 110.65 (-0.9%)  RSI: 43.7  ATR:2.16%  Vol:0.5x  dn
+[19:17:15] INFO    XOM    $ 161.81 (-0.6%)  RSI: 54.5  ATR:1.86%  Vol:0.8x  dn
+[19:17:16] INFO    CVX    $ 213.12 (-0.9%)  RSI: 56.9  ATR:1.84%  Vol:0.6x  up
+[19:17:17] INFO    UNH    $ 349.50 (-1.2%)  RSI: 45.8  ATR:2.65%  Vol:0.6x  dn
+[19:17:17] INFO    LLY    $1339.25 (-0.8%)  RSI: 45.5  ATR:2.19%  Vol:0.5x  dn
+[19:17:18] INFO    ABBV   $ 291.99 (-1.0%)  RSI: 54.5  ATR:1.93%  Vol:0.5x  up
+[19:17:18] INFO    XLK    $ 165.25 (-0.6%)  RSI: 51.1  ATR:2.77%  Vol:0.9x  dn
+[19:17:19] INFO    XLF    $  55.43 (-1.0%)  RSI: 49.9  ATR:1.30%  Vol:0.5x  dn
+[19:17:19] INFO    XLE    $  62.67 (-0.7%)  RSI: 56.7  ATR:1.81%  Vol:0.6x  dn
+[19:17:19] INFO    XLV    $ 180.70 (-0.6%)  RSI: 51.5  ATR:1.45%  Vol:0.7x  dn
+[19:17:20] INFO    XBI    $ 152.63 (-1.4%)  RSI: 43.0  ATR:2.41%  Vol:1.0x  dn
+[19:17:20] INFO    XRT    $  83.32 (-2.0%)  RSI: 39.7  ATR:1.83%  Vol:1.0x  dn
+[19:17:21] INFO    XLU    $  43.00 (-1.4%)  RSI: 50.4  ATR:1.28%  Vol:0.6x  ->
+[19:17:21] INFO    XLI    $ 167.89 (-0.7%)  RSI: 53.7  ATR:1.54%  Vol:0.6x  ->
+[19:17:22] INFO    XLP    $  88.10 (-1.3%)  RSI: 45.8  ATR:1.36%  Vol:0.6x  dn
+[19:17:22] INFO    TLT    $  79.17 (-0.4%)  RSI: 38.6  ATR:0.74%  Vol:0.8x  dn
+[19:17:23] INFO    GLD    $ 322.23 (-0.6%)  RSI: 35.6  ATR:1.89%  Vol:0.7x  dn
+[19:17:23] INFO    SLV    $  36.42 (-1.8%)  RSI: 35.9  ATR:3.69%  Vol:1.0x  dn
+[19:17:23] INFO    USO    $ 130.31 (-2.1%)  RSI: 40.1  ATR:3.05%  Vol:1.3x  dn
+[19:17:24] INFO    UUP    $  29.96 (+0.1%)  RSI: 53.0  ATR:0.55%  Vol:0.6x  up
+[19:17:24] INFO    IJR    $ 131.66 (-1.6%)  RSI: 41.9  ATR:1.49%  Vol:0.9x  dn
+[19:17:25] INFO    RARE   $  18.63 (-1.7%)  RSI: 50.9  ATR:4.07%  Vol:0.7x  ->
+[19:17:25] INFO    RKLB   $  53.46 (-0.4%)  RSI: 45.1  ATR:7.35%  Vol:0.8x  dn
+[19:17:25] INFO    SMCI   $  26.07 (-1.0%)  RSI: 51.5  ATR:6.11%  Vol:0.5x  dn
+[19:17:26] INFO    HOOD   $  70.28 (-2.5%)  RSI: 44.7  ATR:5.48%  Vol:0.7x  dn
+[19:17:26] INFO    AMC    $   3.73 (-1.8%)  RSI: 56.8  ATR:5.97%  Vol:0.6x  up
+[19:17:27] INFO    SOXL   $  35.42 (-4.8%)  RSI: 42.7  ATR:17.71%  Vol:0.7x  dn
+[19:17:27] INFO    SOXS   $  39.85 (+4.7%)  RSI: 46.7  ATR:17.30%  Vol:0.7x  dn
+[19:17:27] INFO    SOFI   $  12.70 (-0.6%)  RSI: 42.4  ATR:4.33%  Vol:0.8x  dn
+[19:17:28] INFO    MRNA   $ 259.88 (+3.5%)  RSI: 59.4  ATR:7.11%  Vol:0.7x  up
+[19:17:28] INFO    BABA   $  81.58 (-0.1%)  RSI: 34.5  ATR:2.86%  Vol:1.3x  dn
+[19:17:29] INFO    KTOS   $  32.31 (+0.5%)  RSI: 46.6  ATR:4.94%  Vol:0.9x  dn
+[19:17:29] INFO    FCX    $  50.03 (-1.5%)  RSI: 41.8  ATR:3.67%  Vol:0.6x  dn
+[19:17:30] INFO    EDIT   $   1.59 (-5.9%)  RSI: 39.7  ATR:8.99%  Vol:0.7x  dn
+[19:17:30] INFO    MP     $  42.05 (-1.7%)  RSI: 60.6  ATR:7.30%  Vol:0.7x  ->
+[19:17:31] INFO    GEVO   $   1.72 (+0.3%)  RSI: 58.2  ATR:5.63%  Vol:1.3x  ->
+[19:17:33] INFO  Market after_hours — no trading. Exiting.
+[23:09:41] INFO  ============================================================
+[23:09:41] INFO  TRADING BOT RUN | 2026-12-30 23:09 ET | closed | mode=scan
+[23:09:41] INFO  Paper mode: True | Telegram: yes
+[23:09:41] INFO  ============================================================
+[23:09:41] INFO  Applied risk overrides: {'rsi_min': 45, 'rsi_max': 72, 'volume_min_mult': 1.1, 'atr_pct_max': 0.05, 'stop_loss_atr_mult': 2.2, 'take_profit_atr_mult': 4.2}
+[23:09:41] INFO  Keep-alive run — market closed, exiting cleanly
+[14:22:06] INFO  ============================================================
+[14:22:06] INFO  TRADING BOT RUN | 2026-12-31 14:22 ET | open | mode=scan
+[14:22:06] INFO  Paper mode: True | Telegram: yes
+[14:22:06] INFO  ============================================================
+[14:22:06] INFO  Applied risk overrides: {'rsi_min': 45, 'rsi_max': 72, 'volume_min_mult': 1.1, 'atr_pct_max': 0.05, 'stop_loss_atr_mult': 2.2, 'take_profit_atr_mult': 4.2}
+[14:22:06] INFO  Fetching macro data...
+[14:22:08] INFO    Futures: ES=+0.00% NQ=+0.00% Gold=+0.00% -> NEUTRAL
+[14:22:08] INFO    Fed:3.88% CPI:3.7% VIX:18.5(normal) Regime:ranging
+[14:22:08] INFO    Scanning StockTwits sentiment...
+[14:22:15] INFO    Fear & Greed: 40 (fear) +0.0 from yesterday
+[14:22:15] INFO    Market breadth: 50% above SMA50 — neutral
+[14:22:15] INFO  Fetching price data for 62 tickers...
+[14:22:15] INFO    SPY    $ 721.37 (-1.1%)  RSI: 47.2  ATR:1.50%  Vol:0.7x  dn
+[14:22:15] INFO    QQQ    $ 660.36 (-1.4%)  RSI: 48.4  ATR:2.17%  Vol:0.8x  dn
+[14:22:16] INFO    IWM    $ 259.23 (-1.2%)  RSI: 38.5  ATR:1.60%  Vol:0.9x  dn
+[14:22:16] INFO    DIA    $ 493.30 (-1.1%)  RSI: 44.2  ATR:1.29%  Vol:0.6x  dn
+[14:22:16] INFO    MDY    $ 638.83 (-1.2%)  RSI: 41.2  ATR:1.40%  Vol:0.5x  dn
+[14:22:17] INFO    VXX    $  18.80 (+3.4%)  RSI: 44.9  ATR:7.08%  Vol:1.0x  dn
+[14:22:17] INFO    EEM    $  56.29 (-0.1%)  RSI: 44.4  ATR:1.94%  Vol:0.6x  dn
+[14:22:17] INFO    EFA    $  98.86 (-0.7%)  RSI: 46.7  ATR:1.07%  Vol:0.9x  dn
+[14:22:18] INFO    FXI    $  31.74 (+0.9%)  RSI: 56.7  ATR:1.33%  Vol:0.6x  ->
+[14:22:18] INFO    EWJ    $  89.15 (-0.7%)  RSI: 50.1  ATR:1.38%  Vol:0.9x  dn
+[14:22:18] INFO    IEUR   $  71.39 (-0.6%)  RSI: 46.1  ATR:1.10%  Vol:0.3x  dn
+[14:22:19] INFO    AAPL   $ 336.72 (-1.0%)  RSI: 43.5  ATR:1.83%  Vol:0.4x  dn
+[14:22:19] INFO    MSFT   $ 455.45 (-1.5%)  RSI: 44.4  ATR:2.65%  Vol:0.3x  dn
+[14:22:19] INFO    NVDA   $ 134.27 (-1.8%)  RSI: 42.2  ATR:5.53%  Vol:0.5x  dn
+[14:22:20] INFO    GOOGL  $ 279.48 (-0.9%)  RSI: 45.4  ATR:2.89%  Vol:0.4x  dn
+[14:22:20] INFO    META   $ 697.10 (-1.1%)  RSI: 54.4  ATR:3.02%  Vol:0.4x  up
+[14:22:20] INFO    AMZN   $ 269.26 (-0.9%)  RSI: 56.9  ATR:2.36%  Vol:0.4x  up
+[14:22:21] INFO    TSLA   $ 387.85 (+0.1%)  RSI: 52.5  ATR:3.73%  Vol:0.6x  up
+[14:22:21] INFO    AMD    $ 463.12 (-2.1%)  RSI: 48.3  ATR:6.24%  Vol:0.5x  dn
+[14:22:21] INFO    PLTR   $ 209.52 (-1.6%)  RSI: 66.3  ATR:3.58%  Vol:0.7x  up
+[14:22:22] INFO    COIN   $  93.58 (+0.3%)  RSI: 39.9  ATR:6.71%  Vol:0.7x  dn
+[14:22:22] INFO    JPM    $ 305.03 (-1.0%)  RSI: 41.7  ATR:1.80%  Vol:0.3x  dn
+[14:22:23] INFO    BAC    $  46.38 (-0.7%)  RSI: 43.7  ATR:1.86%  Vol:0.3x  dn
+[14:22:23] INFO    GS     $ 794.01 (-1.1%)  RSI: 40.8  ATR:2.36%  Vol:0.4x  dn
+[14:22:23] INFO    MS     $ 162.63 (-1.1%)  RSI: 38.1  ATR:2.26%  Vol:0.3x  dn
+[14:22:24] INFO    C      $ 109.40 (-1.1%)  RSI: 40.6  ATR:2.13%  Vol:0.4x  dn
+[14:22:24] INFO    MACRO TRIGGER on XOM: iran
+[14:22:24] INFO    MACRO ALERT on XOM: iran
+[14:22:24] INFO    XOM    $ 162.79 (+0.6%)  RSI: 56.2  ATR:1.79%  Vol:0.5x  dn NEG
+[14:22:25] INFO    CVX    $ 214.57 (+0.7%)  RSI: 58.6  ATR:1.77%  Vol:0.5x  up
+[14:22:26] INFO    UNH    $ 348.88 (-0.2%)  RSI: 45.4  ATR:2.53%  Vol:0.4x  dn
+[14:22:26] INFO    LLY    $1326.19 (-1.0%)  RSI: 42.3  ATR:2.18%  Vol:0.3x  dn
+[14:22:26] INFO    ABBV   $ 291.01 (-0.3%)  RSI: 52.8  ATR:1.87%  Vol:0.2x  up
+[14:22:27] INFO    XLK    $ 162.53 (-1.6%)  RSI: 47.6  ATR:2.77%  Vol:0.5x  dn
+[14:22:27] INFO    XLF    $  54.85 (-1.0%)  RSI: 45.5  ATR:1.32%  Vol:0.4x  dn
+[14:22:27] INFO    XLE    $  62.62 (-0.1%)  RSI: 56.4  ATR:1.78%  Vol:0.7x  dn
+[14:22:28] INFO    XLV    $ 179.36 (-0.7%)  RSI: 47.5  ATR:1.42%  Vol:0.5x  dn
+[14:22:28] INFO    XBI    $ 151.35 (-0.8%)  RSI: 41.0  ATR:2.38%  Vol:0.7x  dn
+[14:22:29] INFO    XRT    $  82.44 (-1.1%)  RSI: 36.9  ATR:1.84%  Vol:1.3x  dn
+[14:22:29] INFO    XLU    $  42.58 (-1.0%)  RSI: 45.8  ATR:1.28%  Vol:0.4x  dn
+[14:22:30] INFO    XLI    $ 165.09 (-1.7%)  RSI: 47.7  ATR:1.60%  Vol:0.6x  dn
+[14:22:30] INFO    XLP    $  87.71 (-0.4%)  RSI: 43.9  ATR:1.32%  Vol:0.3x  dn
+[14:22:30] INFO    TLT    $  77.96 (-1.5%)  RSI: 30.3  ATR:0.82%  Vol:1.5x  dn
+[14:22:31] INFO    GLD    $ 327.55 (+1.7%)  RSI: 41.4  ATR:1.87%  Vol:0.7x  dn
+[14:22:31] INFO    SLV    $  38.24 (+5.0%)  RSI: 44.8  ATR:3.74%  Vol:1.5x  dn
+[14:22:31] INFO    USO    $ 136.81 (+5.0%)  RSI: 49.4  ATR:3.09%  Vol:2.0x  dn
+[14:22:31] INFO    UUP    $  30.08 (+0.4%)  RSI: 56.3  ATR:0.54%  Vol:1.0x  up
+[14:22:32] INFO    IJR    $ 129.93 (-1.3%)  RSI: 37.7  ATR:1.53%  Vol:0.8x  dn
+[14:22:32] INFO    RARE   $  18.50 (-0.7%)  RSI: 49.7  ATR:3.93%  Vol:0.2x  ->
+[14:22:32] INFO    RKLB   $  51.38 (-3.9%)  RSI: 41.8  ATR:7.47%  Vol:0.7x  dn
+[14:22:34] INFO    SMCI   $  25.51 (-2.1%)  RSI: 49.2  ATR:6.04%  Vol:0.5x  dn
+[14:22:34] INFO    HOOD   $  69.35 (-1.3%)  RSI: 43.3  ATR:5.48%  Vol:0.6x  dn
+[14:22:34] INFO    AMC    $   3.60 (-3.6%)  RSI: 52.3  ATR:6.08%  Vol:0.6x  up
+[14:22:35] INFO    SOXL   $  33.06 (-6.7%)  RSI: 40.8  ATR:18.21%  Vol:0.7x  dn
+[14:22:35] INFO    SOXS   $  42.59 (+6.9%)  RSI: 49.1  ATR:15.56%  Vol:0.7x  dn
+[14:22:35] INFO    SOFI   $  12.49 (-1.6%)  RSI: 40.3  ATR:4.28%  Vol:0.8x  dn
+[14:22:36] INFO    MRNA   $ 252.35 (-2.9%)  RSI: 55.5  ATR:7.21%  Vol:0.4x  up
+[14:22:36] INFO    BABA   $  81.86 (+0.3%)  RSI: 35.6  ATR:2.77%  Vol:0.9x  dn
+[14:22:36] INFO    KTOS   $  31.27 (-3.2%)  RSI: 42.3  ATR:5.04%  Vol:0.5x  dn
+[14:22:37] INFO    MACRO TRIGGER on FCX: trump, tariff
+[14:22:37] INFO    MACRO ALERT on FCX: trump, tariff
+[14:22:37] INFO    FCX    $  56.22 (+12.4%)  RSI: 59.9  ATR:3.99%  Vol:3.3x  -> NEG
+[14:22:37] INFO    EDIT   $   1.53 (-3.7%)  RSI: 37.6  ATR:8.99%  Vol:0.8x  dn
+[14:22:37] INFO    MP     $  42.24 (+0.5%)  RSI: 61.0  ATR:7.15%  Vol:0.6x  ->
+[14:22:38] INFO    GEVO   $   1.68 (-2.0%)  RSI: 55.1  ATR:5.57%  Vol:0.7x  ->
+[14:22:40] INFO  Account equity: $918,684.21 | Buying power: $3,674,736.84
+[14:22:40] WARN  Small-account mode: sizing as $2,000.00 (real equity $918,684.21) | pos cap 34%
+[14:22:40] WARN  Options-only mode ON | 14-21 DTE | ITM strike
+[14:22:41] INFO  Telegram sent (397 chars) attempt 1
+[14:22:41] INFO  Macro alert sent — suppressed for rest of today
+[14:22:41] INFO  
+-- Position Monitor ------------------------------------------
+[14:22:41] INFO  Syncing positions from Alpaca...
+[14:22:41] INFO  Position sync: no changes
+[14:22:41] INFO  No open positions — monitor complete
+[14:22:42] INFO  Open positions: 0/3
+[14:22:42] INFO  Scanning 62 tickers | open | Regime:ranging | VIX:18.5
+[14:22:42] INFO    META LONG rejected: 1H weak: price $697.17 vs SMA20 $710.78, RSI 22.0
+[14:22:42] INFO    AMZN LONG rejected: 1H weak: price $269.25 vs SMA20 $271.80, RSI 36.9
+[14:22:42] INFO    up SIGNAL: PLTR [70] entry:$209.52 stop:$193.04 target:$240.98 R/R:1.91
+[14:22:42] INFO    UUP LONG rejected: 1H overbought: RSI 87.6
+[14:22:42] INFO  Scan complete: 1 signal(s) | 5 near-misses
+[14:22:42] INFO  Near-misses: AMZN 73 (Vol 0.4x (need 1.1x)) | UUP 71 (Vol 1.0x (need 1.1x)) | MRNA 69 (Vol 0.4x (need 1.1x))
+[14:22:43] INFO  Telegram sent (144 chars) attempt 1
+[14:22:43] INFO  AI scoring PLTR (LONG)...
+[14:22:43] INFO  Pattern memory: derived is_option for 31 untagged trade(s)
+[14:22:57] INFO    REJECTED LONG: score=32 skip conf=medium size=0.0x
+[14:22:57] INFO    PLTR is 15.2% above SMA50 making it extremely extended, RSI at 66.3 approaching overbought territory, and volume ratio is weak at 0.69x showing lack of conviction. The broader market is selling off with SPY -1.1%, QQQ -1.4%, and a clear rotation OUT of tech into cyclicals — all Mag7 below 50-day SMAs. With extreme fear sentiment (F&G 25), Fed hawkish posture, and PLTR trading below VWAP, this is fighting the tape on multiple levels. Pattern memory shows 24% win rate with 5 consecutive losses and zero targets hit — capital preservation must take priority.
+[14:22:57] INFO    Pattern: With a 24% win rate, 5 straight losses, and zero targets ever hit, combined with an extended tech name in a tech-rotation-out environment, this trade has no statistical or contextual edge.
+[14:22:57] INFO    Risks: ['15.2% above SMA50 is dangerously extended — mean reversion risk is high', 'Broad market rotation OUT of tech into cyclicals directly works against PLTR', '5 consecutive losses in pattern memory with 0 targets hit in 66 options trades', 'Extreme fear sentiment at 25/100 with Fed hawkish stance', 'Volume ratio 0.69x shows no buying conviction on a down day', 'Below VWAP signals institutional distribution', 'Wide stop at -7.9% with 3.58% ATR means high probability of getting stopped']
+[14:22:57] WARN    FLAG: caution
+[14:22:57] INFO    Tokens: 2764in / 430out
+[14:22:57] INFO  Telegram sent (267 chars) attempt 1
+[14:22:57] INFO  
+Run complete: 0 new position(s) opened
+[14:22:58] INFO    SHA check trades.json: 200
+[14:22:59] INFO    Commit trades.json: 200
+[14:22:59] INFO    Committed trades.json to repo
+[14:22:59] INFO    SHA check feedback.json: 200
+[14:23:01] INFO    Commit feedback.json: 200
+[14:23:01] INFO    Committed feedback.json to repo
+[14:23:01] INFO    SHA check backtest_latest.json: 200
+[14:23:02] INFO    Commit backtest_latest.json: 200
+[14:23:02] INFO    Committed backtest_latest.json to repo
+[14:23:03] INFO    SHA check auto_adjust_latest.json: 200
+[14:23:04] INFO    Commit auto_adjust_latest.json: 200
+[14:23:04] INFO    Committed auto_adjust_latest.json to repo
